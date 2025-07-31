@@ -84,12 +84,12 @@
                             </div>
 
                             <div class="mb-3">
-                                <label for="pricing_per_user" class="form-label">
-                                    <i class="fas fa-rupee-sign me-1"></i>Pricing per User (₹/month)
+                                <label for="company_name" class="form-label">
+                                    <i class="fas fa-building me-1"></i>Company Name
                                 </label>
-                                <input type="number" class="form-control" id="pricing_per_user" 
-                                       name="pricing_per_user" value="{{ config.pricing_per_user }}" min="0">
-                                <div class="form-text">Monthly subscription price per employee</div>
+                                <input type="text" class="form-control" id="company_name" 
+                                       name="company_name" value="{{ config.company_name or 'Your Company' }}">
+                                <div class="form-text">Your company name for reports and branding</div>
                             </div>
 
                             <button type="submit" class="btn btn-primary">
@@ -149,7 +149,8 @@
                                         {% for employee in employees %}
                                         <tr>
                                             <td>
-                                                <i class="fas fa-user me-1"></i>{{ employee }}
+                                                <i class="fas fa-user me-1"></i>{{ users.get(employee, {}).get('employee_name', 'Unknown') }} ({{ employee }})
+                                                <br><small class="text-muted">{{ users.get(employee, {}).get('department', 'Unknown Department') }}</small>
                                             </td>
                                             <td>
                                                 <div class="btn-group btn-group-sm">
@@ -209,9 +210,9 @@
                             <div class="col-md-3">
                                 <div class="card bg-light">
                                     <div class="card-body text-center">
-                                        <i class="fas fa-rupee-sign fa-2x text-success mb-2"></i>
-                                        <h4 class="mb-0">₹{{ config.pricing_per_user * employees|length }}</h4>
-                                        <small class="text-muted">Monthly Revenue</small>
+                                        <i class="fas fa-shield-alt fa-2x text-success mb-2"></i>
+                                        <h4 class="mb-0">Perpetual</h4>
+                                        <small class="text-muted">Software License</small>
                                     </div>
                                 </div>
                             </div>

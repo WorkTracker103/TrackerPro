@@ -63,7 +63,9 @@ def load_config():
             "break_time_minutes": 30,
             "auto_sleep_minutes": 10,
             "screenshot_interval_minutes": 5,
-            "pricing_per_user": 199
+            "company_name": "Your Company",
+            "license_type": "perpetual",
+            "max_employees": 50
         }
         save_config(config)
         return config
@@ -145,7 +147,8 @@ def dashboard():
                              employee_data={employee_id: {'score': score, 'entries': data.get('entries', [])}},
                              single_employee=True)
     
-    # For founders, show all employees
+    # For founders, show all employees with names
+    users = load_users()
     files = [f for f in os.listdir('data') if f.startswith('report_EN') and f.endswith('.json')]
     employee_data = {}
     
@@ -153,11 +156,19 @@ def dashboard():
         employee_id = file.replace('report_', '').replace('.json', '')
         data = get_employee_data(employee_id)
         score = calculate_employee_score(data.get('entries', []))
+        
+        # Get employee name from users.json
+        employee_name = users.get(employee_id, {}).get('employee_name', f'Employee {employee_id}')
+        department = users.get(employee_id, {}).get('department', 'Unknown')
+        
         employee_data[employee_id] = {
             'score': score,
             'entries': data.get('entries', []),
             'total_work_time': data.get('total_work_time', 0),
-            'total_break_time': data.get('total_break_time', 0)
+            'total_break_time': data.get('total_break_time', 0),
+            'employee_name': employee_name,
+            'department': department,
+            'display_name': f"{employee_name} ({employee_id})"
         }
     
     return render_template('dashboard.html', employee_data=employee_data)
@@ -195,7 +206,7 @@ def admin_panel():
     # Get employee list
     employees = [k for k, v in users.items() if v.get('user_type') == 'employee']
     
-    return render_template('admin_panel.html', config=config, employees=employees)
+    return render_template('admin_panel.html', config=config, employees=employees, users=users)
 
 @app.route('/admin/update_config', methods=['POST'])
 def update_config():
@@ -206,7 +217,7 @@ def update_config():
     config['break_time_minutes'] = int(request.form['break_time_minutes'])
     config['auto_sleep_minutes'] = int(request.form['auto_sleep_minutes'])
     config['screenshot_interval_minutes'] = int(request.form['screenshot_interval_minutes'])
-    config['pricing_per_user'] = int(request.form['pricing_per_user'])
+    config['company_name'] = request.form.get('company_name', config.get('company_name', 'Your Company'))
     
     save_config(config)
     return redirect('/admin')

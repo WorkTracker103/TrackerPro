@@ -16,6 +16,16 @@ def generate_employee_data():
         }
     }
     
+    # Employee names and details
+    employee_names = [
+        'John Smith', 'Sarah Johnson', 'Michael Davis', 'Emily Wilson', 'David Brown',
+        'Jessica Taylor', 'Robert Anderson', 'Ashley Thompson', 'Christopher Garcia', 'Amanda Martinez',
+        'Matthew Rodriguez', 'Lisa Miller', 'Daniel Jackson', 'Jennifer White', 'Anthony Lewis',
+        'Michelle Lee', 'Kevin Walker', 'Nicole Hall', 'Ryan Allen', 'Stephanie Young'
+    ]
+    
+    departments = ['Development', 'Design', 'Sales', 'Marketing', 'HR', 'Finance', 'Operations', 'Support']
+    
     # Add 20 employees
     for i in range(1, 21):
         emp_id = f'EN{i}'
@@ -23,6 +33,8 @@ def generate_employee_data():
             'password_hash': generate_password_hash('employee123'),
             'user_type': 'employee',
             'employee_id': emp_id,
+            'employee_name': employee_names[i-1],
+            'department': random.choice(departments),
             'created_date': datetime.now().isoformat()
         }
     
@@ -113,8 +125,9 @@ def generate_employee_data():
             "entries": entries,
             "total_work_time": total_work_time,
             "total_break_time": total_break_time,
-            "employee_name": f"Employee {i}",
-            "department": random.choice(["Development", "Design", "Sales", "Marketing", "HR", "Finance"]),
+            "employee_name": employee_names[i-1],
+            "employee_id": emp_id,
+            "department": random.choice(departments),
             "last_updated": datetime.now().isoformat()
         }
         
@@ -140,7 +153,7 @@ def generate_employee_data():
         # Calculate productivity score
         productivity_score = max(0, min(100, active_blocks * 5 + work_score - distractions))
         
-        print(f"{emp_id}: {productivity_score}% productivity, {active_blocks} active blocks, {distractions} distractions")
+        print(f"{emp_id} ({employee_names[i-1]}): {productivity_score}% productivity, {active_blocks} active blocks, {distractions} distractions")
 
 if __name__ == "__main__":
     # Ensure directories exist
