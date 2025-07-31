@@ -34,7 +34,7 @@ Preferred communication style: Simple, everyday language.
 - User types: 'founder' and 'employee'
 - Password hashing with Werkzeug security
 - Session management with Flask sessions
-- User data stored in users.json file
+- User data stored in users.json file with employee names and departments
 
 ### Activity Tracking
 - Real-time mouse and keyboard activity monitoring
@@ -48,17 +48,30 @@ Preferred communication style: Simple, everyday language.
 - Productivity score calculation with penalties
 - Daily, weekly, and monthly reporting
 
+### Data Management & Cleanup
+- **Automatic Data Cleanup**: Daily cleanup of old screenshots and data after report generation
+- **Daily Report Generation**: Comprehensive daily reports with productivity analysis and recommendations
+- **Data Retention**: Configurable retention period (default 1 day) for screenshots and raw activity data
+- **Report Storage**: Permanent storage of daily reports in JSON and CSV formats
+
+### Mobile & Email Integration
+- **Mobile API**: RESTful endpoints for mobile app integration
+- **Email Reports**: Automated daily, weekly, and monthly email reports
+- **Mobile Dashboard**: API endpoints for employee daily reports, leaderboards, and summaries
+- **Email Scheduling**: Configurable email report timing and automation
+
 ### Database Models
-- **Employee**: User account information
+- **Employee**: User account information with names and departments
 - **ActivityLog**: Individual activity entries with timestamps
-- **DailyReport**: Aggregated daily productivity metrics
-- **Configuration**: System-wide settings storage
+- **DailyReport**: Aggregated daily productivity metrics with detailed analysis
+- **Configuration**: System-wide settings including cleanup and email preferences
 
 ### Admin Panel
 - Founder-only access to system configuration
-- Employee management and monitoring
-- Global settings modification
-- Email notification configuration
+- Employee management and monitoring with real names
+- Global settings modification including cleanup automation
+- Email notification configuration and manual report sending
+- Quick action buttons for data cleanup and report generation
 
 ## Data Flow
 

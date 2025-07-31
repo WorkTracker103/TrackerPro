@@ -1,0 +1,41 @@
+Employee ID,Employee Name,Department,Date,Productivity Score,Active Time (min),Break Time (min),Work Score,Distractions,Performance Grade
+EN20,Stephanie Young,Design,2025-07-31,100,330,180,180,20,Excellent
+
+Timeline
+Time,Activity,Score,Application
+09:00,active,9,Zoom
+09:15,break,1,System Idle
+09:30,active,3,Amazon
+09:45,active,1,Games
+10:00,active,10,Photoshop
+10:15,active,9,Jupyter Notebook
+10:30,active,8,Chrome - Work
+10:45,break,2,System Idle
+11:00,break,3,System Idle
+11:15,active,8,PowerPoint
+11:30,break,2,System Idle
+11:45,active,7,Slack
+12:00,break,2,System Idle
+12:15,active,10,SQL Server
+12:30,active,10,Chrome - Work
+12:45,active,6,Jupyter Notebook
+13:00,active,8,SQL Server
+13:15,active,8,SAP
+13:30,break,3,System Idle
+13:45,active,7,Zoom
+14:00,sleep,0,System Idle
+14:15,active,8,Visual Studio Code
+14:30,active,3,Personal Email
+14:45,active,7,Zoom
+15:00,active,6,Tableau
+15:15,break,1,System Idle
+15:30,break,2,System Idle
+15:45,sleep,0,System Idle
+16:00,active,6,Photoshop
+16:15,break,3,System Idle
+16:30,active,8,IntelliJ IDEA
+16:45,break,2,System Idle
+17:00,active,2,Chrome - YouTube
+17:15,break,3,System Idle
+17:30,active,9,Tableau
+17:45,break,3,System Idle

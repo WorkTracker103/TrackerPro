@@ -38,6 +38,11 @@ os.makedirs('data', exist_ok=True)
 os.makedirs('screenshots', exist_ok=True)
 os.makedirs('templates', exist_ok=True)
 os.makedirs('static', exist_ok=True)
+os.makedirs('daily_reports', exist_ok=True)
+
+# Register mobile API blueprint
+from mobile_api import mobile_api
+app.register_blueprint(mobile_api)
 
 def load_users():
     """Load users from users.json"""
@@ -338,6 +343,62 @@ def track_activity_api():
     save_employee_data(employee_id, employee_data)
     
     return jsonify({'status': 'success', 'score': calculate_employee_score(employee_data['entries'])})
+
+@app.route('/admin/cleanup_data', methods=['POST'])
+def manual_cleanup():
+    """Manual data cleanup trigger"""
+    if not session.get('logged_in') or session.get('user_type') != 'founder':
+        return redirect('/login')
+    
+    try:
+        from data_cleanup import cleanup_old_data
+        cleanup_old_data()
+        return jsonify({'success': True, 'message': 'Data cleanup completed successfully'})
+    except Exception as e:
+        return jsonify({'success': False, 'message': f'Cleanup failed: {str(e)}'})
+
+@app.route('/admin/send_reports', methods=['POST'])
+def manual_send_reports():
+    """Manual email report sending"""
+    if not session.get('logged_in') or session.get('user_type') != 'founder':
+        return redirect('/login')
+    
+    try:
+        from email_reports import send_daily_reports
+        send_daily_reports()
+        return jsonify({'success': True, 'message': 'Daily reports sent successfully'})
+    except Exception as e:
+        return jsonify({'success': False, 'message': f'Email sending failed: {str(e)}'})
+
+@app.route('/daily_reports')
+def view_daily_reports():
+    """View daily reports summary"""
+    if not session.get('logged_in'):
+        return redirect('/login')
+    
+    from data_cleanup import get_daily_reports_summary
+    reports = get_daily_reports_summary()
+    
+    return render_template('daily_reports.html', reports=reports)
+
+@app.route('/mobile_info')
+def mobile_info():
+    """Show mobile access information"""
+    if not session.get('logged_in'):
+        return redirect('/login')
+    
+    config = load_config()
+    base_url = request.host_url.rstrip('/')
+    
+    mobile_endpoints = {
+        'login': f'{base_url}/api/mobile/login',
+        'daily_report': f'{base_url}/api/mobile/daily_report/[employee_id]',
+        'weekly_summary': f'{base_url}/api/mobile/weekly_summary/[employee_id]',
+        'leaderboard': f'{base_url}/api/mobile/company_leaderboard',
+        'health': f'{base_url}/api/mobile/health'
+    }
+    
+    return render_template('mobile_info.html', endpoints=mobile_endpoints, config=config)
 
 with app.app_context():
     # Import models to ensure tables are created

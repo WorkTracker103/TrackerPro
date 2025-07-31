@@ -1,0 +1,41 @@
+Employee ID,Employee Name,Department,Date,Productivity Score,Active Time (min),Break Time (min),Work Score,Distractions,Performance Grade
+EN1,John Smith,HR,2025-07-31,100,360,150,175,25,Excellent
+
+Timeline
+Time,Activity,Score,Application
+09:00,active,10,SAP
+09:15,active,8,PowerPoint
+09:30,active,6,Jupyter Notebook
+09:45,break,2,System Idle
+10:00,break,2,System Idle
+10:15,break,3,System Idle
+10:30,active,6,Tableau
+10:45,active,8,Excel
+11:00,active,9,Chrome - Work
+11:15,sleep,0,System Idle
+11:30,active,2,Instagram
+11:45,active,7,Slack
+12:00,active,6,Excel
+12:15,active,9,Microsoft Teams
+12:30,active,6,Excel
+12:45,sleep,0,System Idle
+13:00,active,3,Spotify
+13:15,active,2,Games
+13:30,break,2,System Idle
+13:45,break,2,System Idle
+14:00,active,7,Visual Studio Code
+14:15,break,1,System Idle
+14:30,active,6,PowerPoint
+14:45,active,8,Zoom
+15:00,active,6,Word
+15:15,active,8,SQL Server
+15:30,active,7,Tableau
+15:45,break,3,System Idle
+16:00,active,8,Tableau
+16:15,active,10,Slack
+16:30,active,9,SQL Server
+16:45,break,1,System Idle
+17:00,break,3,System Idle
+17:15,active,2,Instagram
+17:30,active,1,Shopping Site
+17:45,break,2,System Idle

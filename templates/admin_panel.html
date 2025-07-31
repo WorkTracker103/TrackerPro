@@ -92,6 +92,28 @@
                                 <div class="form-text">Your company name for reports and branding</div>
                             </div>
 
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="auto_cleanup_data" 
+                                           name="auto_cleanup_data" {{ 'checked' if config.get('auto_cleanup_data', True) }}>
+                                    <label class="form-check-label" for="auto_cleanup_data">
+                                        <i class="fas fa-broom me-1"></i>Auto cleanup old data daily
+                                    </label>
+                                    <div class="form-text">Automatically generate reports and clean old data/screenshots</div>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="daily_email_reports" 
+                                           name="daily_email_reports" {{ 'checked' if config.get('daily_email_reports', True) }}>
+                                    <label class="form-check-label" for="daily_email_reports">
+                                        <i class="fas fa-envelope me-1"></i>Send daily email reports
+                                    </label>
+                                    <div class="form-text">Email daily productivity reports to employees and founders</div>
+                                </div>
+                            </div>
+
                             <button type="submit" class="btn btn-primary">
                                 <i class="fas fa-save me-1"></i>Update Configuration
                             </button>
@@ -237,13 +259,31 @@
                         </div>
 
                         <div class="mt-4">
-                            <h6>📋 Quick Setup Instructions:</h6>
+                            <h6>🚀 Quick Actions:</h6>
+                            <div class="btn-group" role="group">
+                                <button type="button" class="btn btn-outline-primary" onclick="triggerCleanup()">
+                                    <i class="fas fa-broom me-1"></i>Generate Reports & Cleanup
+                                </button>
+                                <button type="button" class="btn btn-outline-success" onclick="sendReports()">
+                                    <i class="fas fa-envelope me-1"></i>Send Email Reports
+                                </button>
+                                <a href="/daily_reports" class="btn btn-outline-info">
+                                    <i class="fas fa-chart-bar me-1"></i>View Daily Reports
+                                </a>
+                                <a href="/mobile_info" class="btn btn-outline-warning">
+                                    <i class="fas fa-mobile-alt me-1"></i>Mobile Access
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="mt-4">
+                            <h6>📋 Setup Instructions:</h6>
                             <ol class="small">
                                 <li>Add employees using the form above</li>
-                                <li>Share employee credentials with your team</li>
-                                <li>Have employees run: <code>python track_activity.py</code></li>
-                                <li>Monitor productivity from the Dashboard</li>
-                                <li>Configure email reports in <code>email_sender.py</code></li>
+                                <li>Configure email settings for automated reports</li>
+                                <li>Install tracker on employee PCs using Windows deployment package</li>
+                                <li>Monitor productivity from Dashboard and Daily Reports</li>
+                                <li>Employees can access reports via email or mobile API</li>
                             </ol>
                         </div>
 
@@ -292,6 +332,50 @@
                 }
             });
         });
+
+        function triggerCleanup() {
+            if (confirm('Generate daily reports and cleanup old data/screenshots?')) {
+                fetch('/admin/cleanup_data', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        alert('✅ Reports generated and cleanup completed successfully!');
+                    } else {
+                        alert('❌ Cleanup failed: ' + data.message);
+                    }
+                })
+                .catch(error => {
+                    alert('❌ Error: ' + error);
+                });
+            }
+        }
+
+        function sendReports() {
+            if (confirm('Send daily email reports to all employees and founder?')) {
+                fetch('/admin/send_reports', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    }
+                })
+                .then(response => response.json())
+                .then(data => {
+                    if (data.success) {
+                        alert('✅ Daily reports sent successfully!');
+                    } else {
+                        alert('❌ Email sending failed: ' + data.message);
+                    }
+                })
+                .catch(error => {
+                    alert('❌ Error: ' + error);
+                });
+            }
+        }
     </script>
 </body>
 </html>

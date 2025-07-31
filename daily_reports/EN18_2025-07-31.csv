@@ -1,0 +1,41 @@
+Employee ID,Employee Name,Department,Date,Productivity Score,Active Time (min),Break Time (min),Work Score,Distractions,Performance Grade
+EN18,Nicole Hall,HR,2025-07-31,100,270,225,164,19,Excellent
+
+Timeline
+Time,Activity,Score,Application
+09:00,break,1,System Idle
+09:15,active,8,Zoom
+09:30,sleep,0,System Idle
+09:45,active,7,SQL Server
+10:00,active,10,Photoshop
+10:15,active,3,WhatsApp Web
+10:30,break,3,System Idle
+10:45,active,10,Tableau
+11:00,active,8,Excel
+11:15,active,9,Tableau
+11:30,active,3,Spotify
+11:45,active,8,AutoCAD
+12:00,active,9,AutoCAD
+12:15,active,7,Jupyter Notebook
+12:30,break,3,System Idle
+12:45,active,7,AutoCAD
+13:00,active,1,Discord
+13:15,sleep,0,System Idle
+13:30,break,3,System Idle
+13:45,break,1,System Idle
+14:00,active,7,Zoom
+14:15,break,3,System Idle
+14:30,active,8,SAP
+14:45,break,1,System Idle
+15:00,active,9,Tableau
+15:15,break,3,System Idle
+15:30,break,1,System Idle
+15:45,break,1,System Idle
+16:00,active,10,Microsoft Teams
+16:15,sleep,0,System Idle
+16:30,break,3,System Idle
+16:45,break,2,System Idle
+17:00,break,2,System Idle
+17:15,break,2,System Idle
+17:30,break,1,System Idle
+17:45,active,10,SAP

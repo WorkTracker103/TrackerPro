@@ -1,0 +1,41 @@
+Employee ID,Employee Name,Department,Date,Productivity Score,Active Time (min),Break Time (min),Work Score,Distractions,Performance Grade
+EN6,Jessica Taylor,Sales,2025-07-31,100,465,45,218,27,Excellent
+
+Timeline
+Time,Activity,Score,Application
+09:00,break,2,System Idle
+09:15,active,8,Word
+09:30,active,8,Slack
+09:45,active,6,Figma
+10:00,break,3,System Idle
+10:15,active,7,Microsoft Teams
+10:30,active,6,Slack
+10:45,active,10,PowerPoint
+11:00,active,6,AutoCAD
+11:15,active,8,IntelliJ IDEA
+11:30,active,8,IntelliJ IDEA
+11:45,active,10,SAP
+12:00,active,8,Tableau
+12:15,active,7,Microsoft Teams
+12:30,sleep,0,System Idle
+12:45,active,6,Tableau
+13:00,active,10,Figma
+13:15,active,7,Word
+13:30,active,6,Jupyter Notebook
+13:45,active,2,TikTok
+14:00,active,4,Facebook
+14:15,active,7,SQL Server
+14:30,break,3,System Idle
+14:45,active,6,Zoom
+15:00,active,4,Twitter
+15:15,sleep,0,System Idle
+15:30,active,10,Jupyter Notebook
+15:45,active,8,Zoom
+16:00,active,8,Excel
+16:15,active,7,SAP
+16:30,active,6,Zoom
+16:45,active,1,Personal Email
+17:00,active,8,Visual Studio Code
+17:15,active,9,Word
+17:30,active,2,Netflix
+17:45,active,7,Photoshop

@@ -1,0 +1,259 @@
+{
+  "date": "2025-07-31",
+  "employee_id": "EN10",
+  "employee_name": "Amanda Martinez",
+  "department": "Finance",
+  "summary": {
+    "productivity_score": 100,
+    "total_active_time": 285,
+    "total_break_time": 240,
+    "total_idle_time": 15,
+    "work_score": 173,
+    "distractions": 22
+  },
+  "top_applications": [
+    [
+      "System Idle",
+      17
+    ],
+    [
+      "Slack",
+      4
+    ],
+    [
+      "SAP",
+      2
+    ],
+    [
+      "Photoshop",
+      2
+    ],
+    [
+      "Zoom",
+      2
+    ]
+  ],
+  "timeline": [
+    {
+      "time": "09:00",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "09:15",
+      "activity": "active",
+      "score": 9,
+      "app": "IntelliJ IDEA"
+    },
+    {
+      "time": "09:30",
+      "activity": "active",
+      "score": 8,
+      "app": "SAP"
+    },
+    {
+      "time": "09:45",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "10:00",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "10:15",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    },
+    {
+      "time": "10:30",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "10:45",
+      "activity": "active",
+      "score": 10,
+      "app": "Photoshop"
+    },
+    {
+      "time": "11:00",
+      "activity": "active",
+      "score": 7,
+      "app": "Zoom"
+    },
+    {
+      "time": "11:15",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "11:30",
+      "activity": "active",
+      "score": 7,
+      "app": "Slack"
+    },
+    {
+      "time": "11:45",
+      "activity": "active",
+      "score": 1,
+      "app": "TikTok"
+    },
+    {
+      "time": "12:00",
+      "activity": "active",
+      "score": 7,
+      "app": "Zoom"
+    },
+    {
+      "time": "12:15",
+      "activity": "active",
+      "score": 9,
+      "app": "PowerPoint"
+    },
+    {
+      "time": "12:30",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "12:45",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "13:00",
+      "activity": "active",
+      "score": 10,
+      "app": "Chrome - Work"
+    },
+    {
+      "time": "13:15",
+      "activity": "active",
+      "score": 4,
+      "app": "Personal Email"
+    },
+    {
+      "time": "13:30",
+      "activity": "active",
+      "score": 9,
+      "app": "Slack"
+    },
+    {
+      "time": "13:45",
+      "activity": "active",
+      "score": 9,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "14:00",
+      "activity": "active",
+      "score": 8,
+      "app": "SAP"
+    },
+    {
+      "time": "14:15",
+      "activity": "active",
+      "score": 8,
+      "app": "Slack"
+    },
+    {
+      "time": "14:30",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "14:45",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    },
+    {
+      "time": "15:00",
+      "activity": "active",
+      "score": 3,
+      "app": "Twitter"
+    },
+    {
+      "time": "15:15",
+      "activity": "active",
+      "score": 7,
+      "app": "Excel"
+    },
+    {
+      "time": "15:30",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "15:45",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    },
+    {
+      "time": "16:00",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "16:15",
+      "activity": "active",
+      "score": 10,
+      "app": "Photoshop"
+    },
+    {
+      "time": "16:30",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "16:45",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "17:00",
+      "activity": "active",
+      "score": 9,
+      "app": "PowerPoint"
+    },
+    {
+      "time": "17:15",
+      "activity": "sleep",
+      "score": 0,
+      "app": "System Idle"
+    },
+    {
+      "time": "17:30",
+      "activity": "active",
+      "score": 7,
+      "app": "Slack"
+    },
+    {
+      "time": "17:45",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    }
+  ],
+  "performance_grade": "Excellent",
+  "recommendations": [
+    "Reduce distracting activities and websites",
+    "Excellent performance! Keep up the good work"
+  ]
+}
