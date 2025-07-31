@@ -1,0 +1,13 @@
+{
+  "break_time_minutes": 30,
+  "auto_sleep_minutes": 10,
+  "screenshot_interval_minutes": 5,
+  "pricing_per_user": 199,
+  "company_name": "Your Company",
+  "founder_email": "founder@company.com",
+  "email_notifications": true,
+  "auto_cleanup_screenshots": true,
+  "work_start_time": "09:00",
+  "work_end_time": "18:00",
+  "timezone": "Asia/Kolkata"
+}

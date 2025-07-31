@@ -1,0 +1,19 @@
+{
+  "founder": {
+    "password_hash": "$2b$12$example_hash_founder",
+    "user_type": "founder",
+    "created_date": "2025-07-31T00:00:00"
+  },
+  "EN1": {
+    "password_hash": "$2b$12$example_hash_en1",
+    "user_type": "employee",
+    "employee_id": "EN1",
+    "created_date": "2025-07-31T00:00:00"
+  },
+  "EN2": {
+    "password_hash": "$2b$12$example_hash_en2",
+    "user_type": "employee",
+    "employee_id": "EN2",
+    "created_date": "2025-07-31T00:00:00"
+  }
+}
