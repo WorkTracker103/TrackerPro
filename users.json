@@ -1,19 +1,7 @@
 {
   "founder": {
-    "password_hash": "$2b$12$example_hash_founder",
+    "password_hash": "scrypt:32768:8:1$EpFKGlCTgh8qXmYr$8c0dfc9c9d8abda4be219414d214d44cb17b3b30a6dbc7432485be38db4a1a2d81ce5c66088a0d0bd65cd3b711914fbfaf638466639f3d6459b0a802e6c40080",
     "user_type": "founder",
-    "created_date": "2025-07-31T00:00:00"
-  },
-  "EN1": {
-    "password_hash": "$2b$12$example_hash_en1",
-    "user_type": "employee",
-    "employee_id": "EN1",
-    "created_date": "2025-07-31T00:00:00"
-  },
-  "EN2": {
-    "password_hash": "$2b$12$example_hash_en2",
-    "user_type": "employee",
-    "employee_id": "EN2",
-    "created_date": "2025-07-31T00:00:00"
+    "created_date": "2025-07-31T09:21:16.308909"
   }
 }

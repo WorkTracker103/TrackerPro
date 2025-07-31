@@ -1,0 +1,26 @@
+{
+  "entries": [
+    {
+      "timestamp": "2025-07-31T09:21:17.122733",
+      "time_block": "09:00",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 0,
+      "tab_title": "Project Development",
+      "application": "Visual Studio Code",
+      "screenshot_path": ""
+    },
+    {
+      "timestamp": "2025-07-31T09:21:17.122740",
+      "time_block": "09:05",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Email Client",
+      "application": "Outlook",
+      "screenshot_path": ""
+    }
+  ],
+  "total_work_time": 120,
+  "total_break_time": 30
+}
