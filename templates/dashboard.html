@@ -22,7 +22,7 @@
                 <a class="nav-link" href="/compare">
                     <i class="fas fa-users me-1"></i>Compare
                 </a>
-                {% if session.user_type == 'founder' %}
+                {% if session.get('user_type') == 'founder' %}
                 <a class="nav-link" href="/admin">
                     <i class="fas fa-cog me-1"></i>Admin
                 </a>
@@ -44,7 +44,7 @@
                     </h2>
                     <div class="text-muted">
                         <i class="fas fa-calendar me-1"></i>
-                        {{ moment().format('MMMM Do YYYY') }}
+                        <span id="current-date"></span>
                     </div>
                 </div>
             </div>
@@ -273,11 +273,22 @@
             location.reload();
         }, 300000);
 
-        // Add current time display
+        // Add current time and date display
         function updateTime() {
             const now = new Date();
             const timeString = now.toLocaleTimeString();
+            const dateString = now.toLocaleDateString('en-US', { 
+                weekday: 'long', 
+                year: 'numeric', 
+                month: 'long', 
+                day: 'numeric' 
+            });
             document.title = `Employee Tracker - ${timeString}`;
+            
+            const dateElement = document.getElementById('current-date');
+            if (dateElement) {
+                dateElement.textContent = dateString;
+            }
         }
         
         setInterval(updateTime, 1000);
