@@ -1,0 +1,369 @@
+{
+  "entries": [
+    {
+      "timestamp": "2025-07-31T09:33:04.360520",
+      "time_block": "09:00",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Planning Session",
+      "application": "AutoCAD",
+      "screenshot_path": "screenshots/EN10_0900.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360533",
+      "time_block": "09:15",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 1,
+      "tab_title": "Code Review",
+      "application": "Photoshop",
+      "screenshot_path": "screenshots/EN10_0915.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360537",
+      "time_block": "09:30",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_0930.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360542",
+      "time_block": "09:45",
+      "activity": "break",
+      "work_done_score": 1,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_0945.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360546",
+      "time_block": "10:00",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 1,
+      "tab_title": "Documentation",
+      "application": "Microsoft Teams",
+      "screenshot_path": "screenshots/EN10_1000.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360550",
+      "time_block": "10:15",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1015.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360553",
+      "time_block": "10:30",
+      "activity": "break",
+      "work_done_score": 1,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1030.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360556",
+      "time_block": "10:45",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1045.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360561",
+      "time_block": "11:00",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 1,
+      "tab_title": "Team Meeting",
+      "application": "Zoom",
+      "screenshot_path": "screenshots/EN10_1100.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360564",
+      "time_block": "11:15",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1115.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360567",
+      "time_block": "11:30",
+      "activity": "active",
+      "work_done_score": 1,
+      "distraction_flags": 3,
+      "tab_title": "Music",
+      "application": "Twitter",
+      "screenshot_path": "screenshots/EN10_1130.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360570",
+      "time_block": "11:45",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 1,
+      "tab_title": "Client Presentation",
+      "application": "Zoom",
+      "screenshot_path": "screenshots/EN10_1145.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360572",
+      "time_block": "12:00",
+      "activity": "break",
+      "work_done_score": 1,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1200.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360574",
+      "time_block": "12:15",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1215.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360576",
+      "time_block": "12:30",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1230.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360579",
+      "time_block": "12:45",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Bug Fixing",
+      "application": "Excel",
+      "screenshot_path": "screenshots/EN10_1245.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360581",
+      "time_block": "13:00",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1300.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360583",
+      "time_block": "13:15",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 1,
+      "tab_title": "Planning Session",
+      "application": "Excel",
+      "screenshot_path": "screenshots/EN10_1315.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360586",
+      "time_block": "13:30",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 0,
+      "tab_title": "Database Query",
+      "application": "Chrome - Work",
+      "screenshot_path": "screenshots/EN10_1330.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360588",
+      "time_block": "13:45",
+      "activity": "break",
+      "work_done_score": 1,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1345.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360591",
+      "time_block": "14:00",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 0,
+      "tab_title": "Testing",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN10_1400.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360593",
+      "time_block": "14:15",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Client Presentation",
+      "application": "Slack",
+      "screenshot_path": "screenshots/EN10_1415.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360596",
+      "time_block": "14:30",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 1,
+      "tab_title": "Bug Fixing",
+      "application": "Tableau",
+      "screenshot_path": "screenshots/EN10_1430.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360599",
+      "time_block": "14:45",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 0,
+      "tab_title": "Code Review",
+      "application": "SQL Server",
+      "screenshot_path": "screenshots/EN10_1445.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360600",
+      "time_block": "15:00",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1500.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360603",
+      "time_block": "15:15",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 1,
+      "tab_title": "Database Query",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN10_1515.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360605",
+      "time_block": "15:30",
+      "activity": "break",
+      "work_done_score": 1,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1530.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360607",
+      "time_block": "15:45",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 1,
+      "tab_title": "Project Development",
+      "application": "IntelliJ IDEA",
+      "screenshot_path": "screenshots/EN10_1545.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360609",
+      "time_block": "16:00",
+      "activity": "break",
+      "work_done_score": 1,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN10_1600.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360612",
+      "time_block": "16:15",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Report Writing",
+      "application": "Zoom",
+      "screenshot_path": "screenshots/EN10_1615.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360614",
+      "time_block": "16:30",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Team Meeting",
+      "application": "SAP",
+      "screenshot_path": "screenshots/EN10_1630.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360617",
+      "time_block": "16:45",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 1,
+      "tab_title": "Bug Fixing",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN10_1645.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360620",
+      "time_block": "17:00",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 0,
+      "tab_title": "Report Writing",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN10_1700.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360623",
+      "time_block": "17:15",
+      "activity": "active",
+      "work_done_score": 2,
+      "distraction_flags": 5,
+      "tab_title": "Entertainment",
+      "application": "WhatsApp Web",
+      "screenshot_path": "screenshots/EN10_1715.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360625",
+      "time_block": "17:30",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Testing",
+      "application": "SQL Server",
+      "screenshot_path": "screenshots/EN10_1730.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.360628",
+      "time_block": "17:45",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Design Work",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN10_1745.png"
+    }
+  ],
+  "total_work_time": 330,
+  "total_break_time": 210,
+  "employee_name": "Employee 10",
+  "department": "Marketing",
+  "last_updated": "2025-07-31T09:33:04.360635"
+}

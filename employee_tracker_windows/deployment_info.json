@@ -1,0 +1,29 @@
+{
+  "version": "1.0.0",
+  "name": "Employee Productivity Tracker",
+  "description": "Professional employee monitoring and productivity tracking system",
+  "features": [
+    "Real-time activity monitoring",
+    "Screenshot capture and analysis",
+    "Productivity scoring system",
+    "Multi-employee dashboard",
+    "CSV report generation",
+    "Email notifications",
+    "Admin control panel",
+    "Secure authentication"
+  ],
+  "system_requirements": {
+    "os": "Windows 10/11",
+    "python": "3.11+",
+    "ram": "4GB minimum",
+    "storage": "1GB free space",
+    "network": "Internet connection for dashboard access"
+  },
+  "security_features": [
+    "Cannot be closed by employees",
+    "Admin-only configuration access",
+    "Encrypted password storage",
+    "Automatic restart on failure",
+    "Hidden from task manager (admin mode)"
+  ]
+}

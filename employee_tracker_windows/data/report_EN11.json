@@ -1,0 +1,369 @@
+{
+  "entries": [
+    {
+      "timestamp": "2025-07-31T09:33:04.361210",
+      "time_block": "09:00",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Client Presentation",
+      "application": "Microsoft Teams",
+      "screenshot_path": "screenshots/EN11_0900.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361220",
+      "time_block": "09:15",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 0,
+      "tab_title": "Planning Session",
+      "application": "IntelliJ IDEA",
+      "screenshot_path": "screenshots/EN11_0915.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361223",
+      "time_block": "09:30",
+      "activity": "sleep",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Away",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_0930.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361227",
+      "time_block": "09:45",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_0945.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361232",
+      "time_block": "10:00",
+      "activity": "active",
+      "work_done_score": 1,
+      "distraction_flags": 5,
+      "tab_title": "Social Media",
+      "application": "WhatsApp Web",
+      "screenshot_path": "screenshots/EN11_1000.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361237",
+      "time_block": "10:15",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 1,
+      "tab_title": "Design Work",
+      "application": "Word",
+      "screenshot_path": "screenshots/EN11_1015.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361240",
+      "time_block": "10:30",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 1,
+      "tab_title": "Testing",
+      "application": "AutoCAD",
+      "screenshot_path": "screenshots/EN11_1030.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361242",
+      "time_block": "10:45",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Bug Fixing",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN11_1045.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361246",
+      "time_block": "11:00",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 0,
+      "tab_title": "Data Analysis",
+      "application": "Zoom",
+      "screenshot_path": "screenshots/EN11_1100.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361248",
+      "time_block": "11:15",
+      "activity": "active",
+      "work_done_score": 4,
+      "distraction_flags": 4,
+      "tab_title": "Personal Chat",
+      "application": "Twitter",
+      "screenshot_path": "screenshots/EN11_1115.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361250",
+      "time_block": "11:30",
+      "activity": "sleep",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Away",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1130.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361253",
+      "time_block": "11:45",
+      "activity": "active",
+      "work_done_score": 2,
+      "distraction_flags": 2,
+      "tab_title": "Social Media",
+      "application": "Reddit",
+      "screenshot_path": "screenshots/EN11_1145.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361255",
+      "time_block": "12:00",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 1,
+      "tab_title": "Design Work",
+      "application": "SQL Server",
+      "screenshot_path": "screenshots/EN11_1200.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361258",
+      "time_block": "12:15",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 0,
+      "tab_title": "Planning Session",
+      "application": "Word",
+      "screenshot_path": "screenshots/EN11_1215.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361261",
+      "time_block": "12:30",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 0,
+      "tab_title": "Client Presentation",
+      "application": "IntelliJ IDEA",
+      "screenshot_path": "screenshots/EN11_1230.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361263",
+      "time_block": "12:45",
+      "activity": "break",
+      "work_done_score": 1,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1245.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361265",
+      "time_block": "13:00",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1300.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361267",
+      "time_block": "13:15",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Team Meeting",
+      "application": "Word",
+      "screenshot_path": "screenshots/EN11_1315.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361270",
+      "time_block": "13:30",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 1,
+      "tab_title": "Project Development",
+      "application": "Microsoft Teams",
+      "screenshot_path": "screenshots/EN11_1330.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361272",
+      "time_block": "13:45",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1345.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361273",
+      "time_block": "14:00",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1400.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361276",
+      "time_block": "14:15",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 0,
+      "tab_title": "Design Work",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN11_1415.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361278",
+      "time_block": "14:30",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1430.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361279",
+      "time_block": "14:45",
+      "activity": "break",
+      "work_done_score": 1,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1445.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361282",
+      "time_block": "15:00",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 1,
+      "tab_title": "Data Analysis",
+      "application": "Word",
+      "screenshot_path": "screenshots/EN11_1500.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361284",
+      "time_block": "15:15",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1515.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361286",
+      "time_block": "15:30",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Report Writing",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN11_1530.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361289",
+      "time_block": "15:45",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 1,
+      "tab_title": "Planning Session",
+      "application": "SAP",
+      "screenshot_path": "screenshots/EN11_1545.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361292",
+      "time_block": "16:00",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Database Query",
+      "application": "Chrome - Work",
+      "screenshot_path": "screenshots/EN11_1600.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361293",
+      "time_block": "16:15",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1615.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361295",
+      "time_block": "16:30",
+      "activity": "break",
+      "work_done_score": 2,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1630.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361297",
+      "time_block": "16:45",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN11_1645.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361299",
+      "time_block": "17:00",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 0,
+      "tab_title": "Database Query",
+      "application": "Microsoft Teams",
+      "screenshot_path": "screenshots/EN11_1700.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361302",
+      "time_block": "17:15",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 1,
+      "tab_title": "Code Review",
+      "application": "IntelliJ IDEA",
+      "screenshot_path": "screenshots/EN11_1715.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361305",
+      "time_block": "17:30",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 0,
+      "tab_title": "Data Analysis",
+      "application": "Microsoft Teams",
+      "screenshot_path": "screenshots/EN11_1730.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.361308",
+      "time_block": "17:45",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 0,
+      "tab_title": "Project Development",
+      "application": "Jupyter Notebook",
+      "screenshot_path": "screenshots/EN11_1745.png"
+    }
+  ],
+  "total_work_time": 345,
+  "total_break_time": 165,
+  "employee_name": "Employee 11",
+  "department": "Sales",
+  "last_updated": "2025-07-31T09:33:04.361315"
+}

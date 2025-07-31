@@ -1,0 +1,127 @@
+{
+  "founder": {
+    "password_hash": "scrypt:32768:8:1$UhmfEPfPC3P7vp7l$9f4fea71444c9ab7a8b20294cf1cb6c800782fb0b0a9359e05f78df1d0a264fd2d924795c9e2384562aaecca0e8ea76ac67481746406a88a296125f7d72fa56b",
+    "user_type": "founder",
+    "created_date": "2025-07-31T09:33:02.451880"
+  },
+  "EN1": {
+    "password_hash": "scrypt:32768:8:1$zcC5JEaycltRo3uA$508768879bf96f72fc040185773574053ef270f61ee704dcb95ad1d48403506c6122952105508f3c3363ad3567d777ccfea6c963f72a569135b2d6bbfaeb9b19",
+    "user_type": "employee",
+    "employee_id": "EN1",
+    "created_date": "2025-07-31T09:33:02.542218"
+  },
+  "EN2": {
+    "password_hash": "scrypt:32768:8:1$W5alQUkpWzmVytuS$0e14cbf27f15710172bf7b884af812cf939e209ef5fccd351ef38927f6dd0588c5f792ddb87f07370bdd378071a9f49268094240687dea49d60194db9f754aa4",
+    "user_type": "employee",
+    "employee_id": "EN2",
+    "created_date": "2025-07-31T09:33:02.633843"
+  },
+  "EN3": {
+    "password_hash": "scrypt:32768:8:1$anAw4Vc5lOlMktfO$0a02383b4d1683039c8014d9d6b8a609bf690e451730862905bf51632411334858d18a0765340348229b5f481f97cf6a32bddae7bfe5576300ab79c0f95172eb",
+    "user_type": "employee",
+    "employee_id": "EN3",
+    "created_date": "2025-07-31T09:33:02.723280"
+  },
+  "EN4": {
+    "password_hash": "scrypt:32768:8:1$13Gqa1ZSFrQ3ShFs$606b81159418781c98de28596922b55212472fe8f70abc0f345c1f778be1cb00a315a5b344bbaa0d1c912c4293af0058adafaeef93f4b1a06799adf4ef0f7334",
+    "user_type": "employee",
+    "employee_id": "EN4",
+    "created_date": "2025-07-31T09:33:02.809576"
+  },
+  "EN5": {
+    "password_hash": "scrypt:32768:8:1$eu5Xy9kP2XU7bofy$df45b7bcebcf0dee392966ba3dc7425076b1c32327028c10bb47af97ef524a149d1b4dbded0bcc2b8098fd708d45e74b08ca1b95571860e69ae07ab860aa130e",
+    "user_type": "employee",
+    "employee_id": "EN5",
+    "created_date": "2025-07-31T09:33:02.901209"
+  },
+  "EN6": {
+    "password_hash": "scrypt:32768:8:1$SIQxhF2nV188tMy9$44d0887e78c2c3bf0ec49de01f9cfda9b46ddd7bed6c4b243c619b47305c7abf474c99f97b0314ed96759a8cc92a3623a69c4d5892b305b59389588bd390e909",
+    "user_type": "employee",
+    "employee_id": "EN6",
+    "created_date": "2025-07-31T09:33:02.986717"
+  },
+  "EN7": {
+    "password_hash": "scrypt:32768:8:1$p0Jbc3uPGds7Bpw2$935fa03efa3b74bf53cdbee94a78b5c9d2b35d1f567f92ed7be722ec230a0d4366c413a37ea9f73537925075d33f33f8c1969c7dc1972bb9ef95c55c69871dc8",
+    "user_type": "employee",
+    "employee_id": "EN7",
+    "created_date": "2025-07-31T09:33:03.076980"
+  },
+  "EN8": {
+    "password_hash": "scrypt:32768:8:1$J5vzOSj8npKpp4Be$f3ba690eba36f750597590ac0f88f95b57ab76f7d7c02a26cb9a4979829071269471de1637c0009a499a1e5fec4c414c4d5dbcee112ab5998617354858d4f69c",
+    "user_type": "employee",
+    "employee_id": "EN8",
+    "created_date": "2025-07-31T09:33:03.158007"
+  },
+  "EN9": {
+    "password_hash": "scrypt:32768:8:1$1i37tzOT6Y778kkS$7bdfb32cb425f38e6dc5a4221ea47b030d69d595a554f88baa1db3303f2e168aef2f7c49724f989af65442943c5d9ec8baeeb3a4a6e104d5a9071e5582533e69",
+    "user_type": "employee",
+    "employee_id": "EN9",
+    "created_date": "2025-07-31T09:33:03.255000"
+  },
+  "EN10": {
+    "password_hash": "scrypt:32768:8:1$YeBuHkJNmmwRTc3D$8164f896badf6e7b59acee60ad67ee2c4e05165ace1fda65bc15b6aba8c098a3b7d09b5fad62119a5a78a9643959d50b25621af140814b9026054f67b7f4afee",
+    "user_type": "employee",
+    "employee_id": "EN10",
+    "created_date": "2025-07-31T09:33:03.346459"
+  },
+  "EN11": {
+    "password_hash": "scrypt:32768:8:1$9HHmCoROVlQr8zIE$9f08e4595d926d16ddb62455e94fa18b78b4016b58d2d3a9fc55495d72d317f6bae65f2a783d885e3e2dff8574cec8df2e49e4f7cfae789215cfe560d67634f0",
+    "user_type": "employee",
+    "employee_id": "EN11",
+    "created_date": "2025-07-31T09:33:03.454513"
+  },
+  "EN12": {
+    "password_hash": "scrypt:32768:8:1$EooK6yxzOnwzV18q$9a85906a04a082ed173cfc326b1b8e9cb049c8be31831e780fb39c4172572c07806c0e4b2b19ae0f59ca891d8bd62aff813743024dd8581f0ff8658b9d3f8dce",
+    "user_type": "employee",
+    "employee_id": "EN12",
+    "created_date": "2025-07-31T09:33:03.558494"
+  },
+  "EN13": {
+    "password_hash": "scrypt:32768:8:1$iMoF67MlOJCasY6c$e2f4144221d96fc4b1f6ddf2ee85bf87edf975cb7fd8fcff1f7aa426e8cf18ae79068c24938871aba7f8abf6a3eab2d3409e232b25dfd4a5a2d545b6f71e9bae",
+    "user_type": "employee",
+    "employee_id": "EN13",
+    "created_date": "2025-07-31T09:33:03.650307"
+  },
+  "EN14": {
+    "password_hash": "scrypt:32768:8:1$jAN6WpYzuH4D7vFM$54f37495bbe7b888f711913eec80fee5d347fda81e1a65657d1dc70684242296d524a85c2e1212ffeb7c98e03b1ea202058b617c9ea0d02f2798902721aa9b0c",
+    "user_type": "employee",
+    "employee_id": "EN14",
+    "created_date": "2025-07-31T09:33:03.743874"
+  },
+  "EN15": {
+    "password_hash": "scrypt:32768:8:1$29zLRmYoEZnFWfvx$8241d0f33b055680db87aa47f0ada73db16f56127e728e1305a39a267cf08e30e443e057ef4198719c2c0cbf00b65541bd8374ebd0ba7aa54ca0235c59f8b819",
+    "user_type": "employee",
+    "employee_id": "EN15",
+    "created_date": "2025-07-31T09:33:03.840477"
+  },
+  "EN16": {
+    "password_hash": "scrypt:32768:8:1$DJZWrRA7jOSzTZvm$6be9813761f0eb07eca8192578e84513ff112dd1987439d6c60de3a43eee3b8e2782f97dfc8610010101498f62ae8e66b7e4390d51871b9f79d72326a408d444",
+    "user_type": "employee",
+    "employee_id": "EN16",
+    "created_date": "2025-07-31T09:33:03.935115"
+  },
+  "EN17": {
+    "password_hash": "scrypt:32768:8:1$34sR1cZ4YYokt0LA$38fd8ee66523df0ff179a499b327a15c6bc86a93f25fcef4da5d06fbfed0e93f1592d0629b01eaec9bf417c4c68d6560c43a61f6b6a1332588275d54066d9c37",
+    "user_type": "employee",
+    "employee_id": "EN17",
+    "created_date": "2025-07-31T09:33:04.020555"
+  },
+  "EN18": {
+    "password_hash": "scrypt:32768:8:1$PJPGRYFj8A8knSmq$574567ec4da29f07cfb874d31e140b3bc64acf1d9505607659f1e8a883d70221b14c99667b5007cce48283765b9ce7e1f189cbb9167dd542bd11449e36ec9d0e",
+    "user_type": "employee",
+    "employee_id": "EN18",
+    "created_date": "2025-07-31T09:33:04.118862"
+  },
+  "EN19": {
+    "password_hash": "scrypt:32768:8:1$P7avQjV8Ul1n8sSl$b08209e7f80e0ab3b09f6e3cd986a7d699e7f4cfc6ddc620ce366d707ccb9ee94aabb6fe2bc344d67716d1831060c840bc3ca9b2a85b717f3828a42a8356d51e",
+    "user_type": "employee",
+    "employee_id": "EN19",
+    "created_date": "2025-07-31T09:33:04.211468"
+  },
+  "EN20": {
+    "password_hash": "scrypt:32768:8:1$vKpVZOnM59phm9q9$67571b644f1a24dd8985db837b96571a533e337bbc31ca317ac458f9a20cd7b5c9d7f8ae488af32c11a096ed40f09869f1e0c587fac72d36182a46bdea12295c",
+    "user_type": "employee",
+    "employee_id": "EN20",
+    "created_date": "2025-07-31T09:33:04.333482"
+  }
+}

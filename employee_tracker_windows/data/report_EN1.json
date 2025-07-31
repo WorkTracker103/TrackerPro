@@ -1,0 +1,369 @@
+{
+  "entries": [
+    {
+      "timestamp": "2025-07-31T09:33:04.338739",
+      "time_block": "09:00",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 0,
+      "tab_title": "Documentation",
+      "application": "Microsoft Teams",
+      "screenshot_path": "screenshots/EN1_0900.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338756",
+      "time_block": "09:15",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN1_0915.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338764",
+      "time_block": "09:30",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 0,
+      "tab_title": "Documentation",
+      "application": "Visual Studio Code",
+      "screenshot_path": "screenshots/EN1_0930.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338776",
+      "time_block": "09:45",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 0,
+      "tab_title": "Client Presentation",
+      "application": "IntelliJ IDEA",
+      "screenshot_path": "screenshots/EN1_0945.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338786",
+      "time_block": "10:00",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Bug Fixing",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN1_1000.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338794",
+      "time_block": "10:15",
+      "activity": "active",
+      "work_done_score": 4,
+      "distraction_flags": 4,
+      "tab_title": "News Reading",
+      "application": "Amazon",
+      "screenshot_path": "screenshots/EN1_1015.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338799",
+      "time_block": "10:30",
+      "activity": "active",
+      "work_done_score": 9,
+      "distraction_flags": 1,
+      "tab_title": "Data Analysis",
+      "application": "Photoshop",
+      "screenshot_path": "screenshots/EN1_1030.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338804",
+      "time_block": "10:45",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 1,
+      "tab_title": "Design Work",
+      "application": "SAP",
+      "screenshot_path": "screenshots/EN1_1045.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338809",
+      "time_block": "11:00",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Client Presentation",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN1_1100.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338814",
+      "time_block": "11:15",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 1,
+      "tab_title": "Planning Session",
+      "application": "Visual Studio Code",
+      "screenshot_path": "screenshots/EN1_1115.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338818",
+      "time_block": "11:30",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Team Meeting",
+      "application": "Word",
+      "screenshot_path": "screenshots/EN1_1130.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338823",
+      "time_block": "11:45",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 1,
+      "tab_title": "Testing",
+      "application": "Chrome - Work",
+      "screenshot_path": "screenshots/EN1_1145.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338833",
+      "time_block": "12:00",
+      "activity": "active",
+      "work_done_score": 2,
+      "distraction_flags": 3,
+      "tab_title": "Gaming",
+      "application": "Instagram",
+      "screenshot_path": "screenshots/EN1_1200.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338839",
+      "time_block": "12:15",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 0,
+      "tab_title": "Team Meeting",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN1_1215.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338845",
+      "time_block": "12:30",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 0,
+      "tab_title": "Bug Fixing",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN1_1230.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338850",
+      "time_block": "12:45",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Design Work",
+      "application": "Slack",
+      "screenshot_path": "screenshots/EN1_1245.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338855",
+      "time_block": "13:00",
+      "activity": "active",
+      "work_done_score": 3,
+      "distraction_flags": 4,
+      "tab_title": "Personal Browsing",
+      "application": "Games",
+      "screenshot_path": "screenshots/EN1_1300.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338861",
+      "time_block": "13:15",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Database Query",
+      "application": "SQL Server",
+      "screenshot_path": "screenshots/EN1_1315.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338866",
+      "time_block": "13:30",
+      "activity": "active",
+      "work_done_score": 3,
+      "distraction_flags": 4,
+      "tab_title": "News Reading",
+      "application": "Discord",
+      "screenshot_path": "screenshots/EN1_1330.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338872",
+      "time_block": "13:45",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 1,
+      "tab_title": "Data Analysis",
+      "application": "Visual Studio Code",
+      "screenshot_path": "screenshots/EN1_1345.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338878",
+      "time_block": "14:00",
+      "activity": "active",
+      "work_done_score": 4,
+      "distraction_flags": 5,
+      "tab_title": "Social Media",
+      "application": "TikTok",
+      "screenshot_path": "screenshots/EN1_1400.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338884",
+      "time_block": "14:15",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 0,
+      "tab_title": "Code Review",
+      "application": "SAP",
+      "screenshot_path": "screenshots/EN1_1415.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338887",
+      "time_block": "14:30",
+      "activity": "sleep",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Away",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN1_1430.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338892",
+      "time_block": "14:45",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 0,
+      "tab_title": "Report Writing",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN1_1445.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338898",
+      "time_block": "15:00",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 0,
+      "tab_title": "Documentation",
+      "application": "Chrome - Work",
+      "screenshot_path": "screenshots/EN1_1500.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338904",
+      "time_block": "15:15",
+      "activity": "active",
+      "work_done_score": 4,
+      "distraction_flags": 3,
+      "tab_title": "Social Media",
+      "application": "Shopping Site",
+      "screenshot_path": "screenshots/EN1_1515.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338909",
+      "time_block": "15:30",
+      "activity": "active",
+      "work_done_score": 2,
+      "distraction_flags": 4,
+      "tab_title": "Entertainment",
+      "application": "Discord",
+      "screenshot_path": "screenshots/EN1_1530.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338915",
+      "time_block": "15:45",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 0,
+      "tab_title": "Report Writing",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN1_1545.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338921",
+      "time_block": "16:00",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 1,
+      "tab_title": "Testing",
+      "application": "Tableau",
+      "screenshot_path": "screenshots/EN1_1600.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338926",
+      "time_block": "16:15",
+      "activity": "active",
+      "work_done_score": 8,
+      "distraction_flags": 1,
+      "tab_title": "Planning Session",
+      "application": "PowerPoint",
+      "screenshot_path": "screenshots/EN1_1615.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338930",
+      "time_block": "16:30",
+      "activity": "break",
+      "work_done_score": 3,
+      "distraction_flags": 0,
+      "tab_title": "Break Time",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN1_1630.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338935",
+      "time_block": "16:45",
+      "activity": "active",
+      "work_done_score": 3,
+      "distraction_flags": 4,
+      "tab_title": "Gaming",
+      "application": "Games",
+      "screenshot_path": "screenshots/EN1_1645.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338943",
+      "time_block": "17:00",
+      "activity": "active",
+      "work_done_score": 7,
+      "distraction_flags": 1,
+      "tab_title": "Client Presentation",
+      "application": "SAP",
+      "screenshot_path": "screenshots/EN1_1700.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338948",
+      "time_block": "17:15",
+      "activity": "active",
+      "work_done_score": 6,
+      "distraction_flags": 0,
+      "tab_title": "Project Development",
+      "application": "Tableau",
+      "screenshot_path": "screenshots/EN1_1715.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338953",
+      "time_block": "17:30",
+      "activity": "active",
+      "work_done_score": 10,
+      "distraction_flags": 1,
+      "tab_title": "Planning Session",
+      "application": "IntelliJ IDEA",
+      "screenshot_path": "screenshots/EN1_1730.png"
+    },
+    {
+      "timestamp": "2025-07-31T09:33:04.338956",
+      "time_block": "17:45",
+      "activity": "sleep",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Away",
+      "application": "System Idle",
+      "screenshot_path": "screenshots/EN1_1745.png"
+    }
+  ],
+  "total_work_time": 480,
+  "total_break_time": 30,
+  "employee_name": "Employee 1",
+  "department": "Marketing",
+  "last_updated": "2025-07-31T09:33:04.338972"
+}

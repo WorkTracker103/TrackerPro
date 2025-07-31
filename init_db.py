@@ -2,8 +2,8 @@ import os
 import json
 from datetime import datetime
 from werkzeug.security import generate_password_hash
-from app import app, db
 import models
+from app import app, db
 
 def initialize_database():
     """Initialize the database with default data"""
@@ -60,36 +60,83 @@ def initialize_database():
             print("✅ Default configuration created")
         
         # Create sample employee data files
-        sample_employees = ['EN1', 'EN2']
+        sample_employees = ['EN1', 'EN2', 'EN3', 'EN4', 'EN5', 'EN6', 'EN7', 'EN8', 'EN9', 'EN10', 
+                           'EN11', 'EN12', 'EN13', 'EN14', 'EN15', 'EN16', 'EN17', 'EN18', 'EN19', 'EN20']
         for emp_id in sample_employees:
             filename = f'data/report_{emp_id}.json'
             if not os.path.exists(filename):
-                # Create sample data for demonstration
+                # Create realistic sample data for demonstration
+                import random
+                
+                # Generate realistic activity entries for the day
+                entries = []
+                work_hours = ['09:00', '09:15', '09:30', '09:45', '10:00', '10:15', '10:30', '10:45', 
+                             '11:00', '11:15', '11:30', '11:45', '12:00', '12:15', '12:30', '12:45',
+                             '13:00', '13:15', '13:30', '13:45', '14:00', '14:15', '14:30', '14:45',
+                             '15:00', '15:15', '15:30', '15:45', '16:00', '16:15', '16:30', '16:45',
+                             '17:00', '17:15', '17:30', '17:45']
+                
+                work_apps = ['Visual Studio Code', 'Excel', 'Word', 'PowerPoint', 'Slack', 'Zoom', 
+                            'Chrome - Work', 'Figma', 'Photoshop', 'AutoCAD', 'SAP', 'SQL Server']
+                work_titles = ['Project Development', 'Data Analysis', 'Report Writing', 'Team Meeting',
+                              'Code Review', 'Design Work', 'Client Presentation', 'Documentation']
+                
+                distraction_apps = ['Chrome - YouTube', 'Facebook', 'Instagram', 'WhatsApp Web', 'Netflix',
+                                   'Games', 'Personal Email', 'Shopping Site']
+                distraction_titles = ['Entertainment', 'Social Media', 'Personal Browsing', 'Gaming',
+                                     'Online Shopping', 'Personal Chat']
+                
+                # Employee performance variations
+                emp_num = int(emp_id[2:]) if len(emp_id) > 2 and emp_id[2:].isdigit() else 1
+                performance_factor = 1.0 - (emp_num * 0.02)  # Slight variation in performance
+                
+                for hour in work_hours:
+                    # Determine activity type
+                    rand = random.random()
+                    if rand < 0.75 * performance_factor:  # Work activity
+                        activity = "active"
+                        work_score = random.randint(6, 10)
+                        distraction_flags = random.randint(0, 1)
+                        app = random.choice(work_apps)
+                        title = random.choice(work_titles)
+                    elif rand < 0.85:  # Break activity
+                        activity = "break"
+                        work_score = random.randint(1, 3)
+                        distraction_flags = 0
+                        app = "System Idle"
+                        title = "Break Time"
+                    elif rand < 0.95:  # Distraction activity
+                        activity = "active"
+                        work_score = random.randint(1, 4)
+                        distraction_flags = random.randint(2, 4)
+                        app = random.choice(distraction_apps)
+                        title = random.choice(distraction_titles)
+                    else:  # Sleep/Idle
+                        activity = "sleep"
+                        work_score = 0
+                        distraction_flags = 0
+                        app = "System Idle"
+                        title = "Away"
+                    
+                    entries.append({
+                        "timestamp": datetime.now().isoformat(),
+                        "time_block": hour,
+                        "activity": activity,
+                        "work_done_score": work_score,
+                        "distraction_flags": distraction_flags,
+                        "tab_title": title,
+                        "application": app,
+                        "screenshot_path": ""
+                    })
+                
+                # Calculate totals
+                total_work_time = len([e for e in entries if e['activity'] == 'active']) * 15  # 15 min blocks
+                total_break_time = len([e for e in entries if e['activity'] == 'break']) * 15
+                
                 sample_data = {
-                    "entries": [
-                        {
-                            "timestamp": datetime.now().isoformat(),
-                            "time_block": "09:00",
-                            "activity": "active",
-                            "work_done_score": 8,
-                            "distraction_flags": 0,
-                            "tab_title": "Project Development",
-                            "application": "Visual Studio Code",
-                            "screenshot_path": ""
-                        },
-                        {
-                            "timestamp": datetime.now().isoformat(),
-                            "time_block": "09:05",
-                            "activity": "active",
-                            "work_done_score": 7,
-                            "distraction_flags": 1,
-                            "tab_title": "Email Client",
-                            "application": "Outlook",
-                            "screenshot_path": ""
-                        }
-                    ],
-                    "total_work_time": 120,  # 2 hours in minutes
-                    "total_break_time": 30   # 30 minutes
+                    "entries": entries,
+                    "total_work_time": total_work_time,
+                    "total_break_time": total_break_time
                 }
                 
                 with open(filename, 'w') as f:
