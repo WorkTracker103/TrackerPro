@@ -4,7 +4,7 @@
   "employee_name": "John Smith",
   "department": "HR",
   "summary": {
-    "productivity_score": 100,
+    "productivity_score": 90,
     "total_active_time": 360,
     "total_break_time": 150,
     "total_idle_time": 30,

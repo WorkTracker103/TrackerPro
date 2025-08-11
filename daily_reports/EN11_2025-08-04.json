@@ -1,0 +1,259 @@
+{
+  "date": "2025-08-04",
+  "employee_id": "EN11",
+  "employee_name": "Matthew Rodriguez",
+  "department": "Support",
+  "summary": {
+    "productivity_score": 100,
+    "total_active_time": 360,
+    "total_break_time": 150,
+    "total_idle_time": 30,
+    "work_score": 206,
+    "distractions": 21
+  },
+  "top_applications": [
+    [
+      "System Idle",
+      12
+    ],
+    [
+      "Visual Studio Code",
+      5
+    ],
+    [
+      "AutoCAD",
+      4
+    ],
+    [
+      "Microsoft Teams",
+      3
+    ],
+    [
+      "Amazon",
+      1
+    ]
+  ],
+  "timeline": [
+    {
+      "time": "09:00",
+      "activity": "sleep",
+      "score": 0,
+      "app": "System Idle"
+    },
+    {
+      "time": "09:15",
+      "activity": "active",
+      "score": 10,
+      "app": "Microsoft Teams"
+    },
+    {
+      "time": "09:30",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    },
+    {
+      "time": "09:45",
+      "activity": "active",
+      "score": 1,
+      "app": "Amazon"
+    },
+    {
+      "time": "10:00",
+      "activity": "active",
+      "score": 10,
+      "app": "Tableau"
+    },
+    {
+      "time": "10:15",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "10:30",
+      "activity": "active",
+      "score": 6,
+      "app": "AutoCAD"
+    },
+    {
+      "time": "10:45",
+      "activity": "active",
+      "score": 7,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "11:00",
+      "activity": "active",
+      "score": 6,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "11:15",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "11:30",
+      "activity": "active",
+      "score": 8,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "11:45",
+      "activity": "active",
+      "score": 6,
+      "app": "Slack"
+    },
+    {
+      "time": "12:00",
+      "activity": "active",
+      "score": 7,
+      "app": "Microsoft Teams"
+    },
+    {
+      "time": "12:15",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "12:30",
+      "activity": "active",
+      "score": 9,
+      "app": "IntelliJ IDEA"
+    },
+    {
+      "time": "12:45",
+      "activity": "active",
+      "score": 8,
+      "app": "Word"
+    },
+    {
+      "time": "13:00",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "13:15",
+      "activity": "active",
+      "score": 9,
+      "app": "AutoCAD"
+    },
+    {
+      "time": "13:30",
+      "activity": "active",
+      "score": 9,
+      "app": "Jupyter Notebook"
+    },
+    {
+      "time": "13:45",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "14:00",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "14:15",
+      "activity": "active",
+      "score": 7,
+      "app": "Figma"
+    },
+    {
+      "time": "14:30",
+      "activity": "active",
+      "score": 9,
+      "app": "Photoshop"
+    },
+    {
+      "time": "14:45",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    },
+    {
+      "time": "15:00",
+      "activity": "active",
+      "score": 10,
+      "app": "SAP"
+    },
+    {
+      "time": "15:15",
+      "activity": "sleep",
+      "score": 0,
+      "app": "System Idle"
+    },
+    {
+      "time": "15:30",
+      "activity": "active",
+      "score": 10,
+      "app": "Excel"
+    },
+    {
+      "time": "15:45",
+      "activity": "active",
+      "score": 9,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "16:00",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "16:15",
+      "activity": "active",
+      "score": 7,
+      "app": "Microsoft Teams"
+    },
+    {
+      "time": "16:30",
+      "activity": "active",
+      "score": 1,
+      "app": "Spotify"
+    },
+    {
+      "time": "16:45",
+      "activity": "active",
+      "score": 8,
+      "app": "AutoCAD"
+    },
+    {
+      "time": "17:00",
+      "activity": "active",
+      "score": 7,
+      "app": "AutoCAD"
+    },
+    {
+      "time": "17:15",
+      "activity": "active",
+      "score": 10,
+      "app": "SQL Server"
+    },
+    {
+      "time": "17:30",
+      "activity": "active",
+      "score": 9,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "17:45",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    }
+  ],
+  "performance_grade": "Excellent",
+  "recommendations": [
+    "Reduce distracting activities and websites",
+    "Excellent performance! Keep up the good work"
+  ]
+}

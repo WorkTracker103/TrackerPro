@@ -2,7 +2,7 @@
   "break_time_minutes": 30,
   "auto_sleep_minutes": 10,
   "screenshot_interval_minutes": 5,
-  "company_name": "Your Company",
+  "company_name": "WorkMeter",
   "founder_email": "founder@company.com",
   "email_notifications": true,
   "auto_cleanup_screenshots": true,

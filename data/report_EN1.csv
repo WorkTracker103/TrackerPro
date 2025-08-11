@@ -1,0 +1,37 @@
+time_block,activity,work_done_score,distraction_flags,tab_title,application
+09:00,active,10,0,Planning Session,SAP
+09:15,active,8,0,Project Development,PowerPoint
+09:30,active,6,0,Database Query,Jupyter Notebook
+09:45,break,2,0,Break Time,System Idle
+10:00,break,2,0,Break Time,System Idle
+10:15,break,3,0,Break Time,System Idle
+10:30,active,6,0,Database Query,Tableau
+10:45,active,8,0,Database Query,Excel
+11:00,active,9,0,Documentation,Chrome - Work
+11:15,sleep,0,0,Away,System Idle
+11:30,active,2,4,Entertainment,Instagram
+11:45,active,7,0,Team Meeting,Slack
+12:00,active,6,0,Client Presentation,Excel
+12:15,active,9,1,Bug Fixing,Microsoft Teams
+12:30,active,6,0,Client Presentation,Excel
+12:45,sleep,0,0,Away,System Idle
+13:00,active,3,5,News Reading,Spotify
+13:15,active,2,4,Entertainment,Games
+13:30,break,2,0,Break Time,System Idle
+13:45,break,2,0,Break Time,System Idle
+14:00,active,7,1,Code Review,Visual Studio Code
+14:15,break,1,0,Break Time,System Idle
+14:30,active,6,0,Report Writing,PowerPoint
+14:45,active,8,1,Team Meeting,Zoom
+15:00,active,6,0,Code Review,Word
+15:15,active,8,1,Bug Fixing,SQL Server
+15:30,active,7,1,Code Review,Tableau
+15:45,break,3,0,Break Time,System Idle
+16:00,active,8,0,Planning Session,Tableau
+16:15,active,10,0,Database Query,Slack
+16:30,active,9,1,Client Presentation,SQL Server
+16:45,break,1,0,Break Time,System Idle
+17:00,break,3,0,Break Time,System Idle
+17:15,active,2,4,Gaming,Instagram
+17:30,active,1,2,News Reading,Shopping Site
+17:45,break,2,0,Break Time,System Idle

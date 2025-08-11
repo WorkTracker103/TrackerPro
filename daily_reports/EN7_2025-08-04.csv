@@ -1,0 +1,41 @@
+Employee ID,Employee Name,Department,Date,Productivity Score,Active Time (min),Break Time (min),Work Score,Distractions,Performance Grade
+EN7,Robert Anderson,Development,2025-08-04,100,315,210,153,31,Excellent
+
+Timeline
+Time,Activity,Score,Application
+09:00,break,2,System Idle
+09:15,break,3,System Idle
+09:30,break,3,System Idle
+09:45,active,7,SQL Server
+10:00,active,10,SQL Server
+10:15,break,3,System Idle
+10:30,active,1,Twitter
+10:45,active,7,Chrome - Work
+11:00,active,8,Photoshop
+11:15,break,1,System Idle
+11:30,active,1,Spotify
+11:45,break,1,System Idle
+12:00,active,10,Slack
+12:15,break,1,System Idle
+12:30,active,7,Slack
+12:45,active,9,Tableau
+13:00,active,10,Photoshop
+13:15,active,7,Figma
+13:30,sleep,0,System Idle
+13:45,break,3,System Idle
+14:00,active,7,Tableau
+14:15,break,1,System Idle
+14:30,break,2,System Idle
+14:45,active,7,Tableau
+15:00,break,3,System Idle
+15:15,active,3,Netflix
+15:30,break,1,System Idle
+15:45,active,3,Games
+16:00,active,6,Excel
+16:15,break,2,System Idle
+16:30,active,8,IntelliJ IDEA
+16:45,active,1,Reddit
+17:00,break,1,System Idle
+17:15,active,1,Facebook
+17:30,active,6,Zoom
+17:45,active,7,Word

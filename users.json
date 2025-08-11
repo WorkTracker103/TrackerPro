@@ -4,14 +4,6 @@
     "user_type": "founder",
     "created_date": "2025-07-31T09:40:40.995237"
   },
-  "EN1": {
-    "password_hash": "scrypt:32768:8:1$EcKOVX8seBZKvzxq$bd989409b5abc8b29f5334d8ac88242898c09d0d41fed3ab536f9913e53974837bb9857c05c91dd0e7467663e8120eed4238cac611b1399cb3253e2e764c31af",
-    "user_type": "employee",
-    "employee_id": "EN1",
-    "employee_name": "John Smith",
-    "department": "HR",
-    "created_date": "2025-07-31T09:40:41.086234"
-  },
   "EN2": {
     "password_hash": "scrypt:32768:8:1$5CuDriyudWyFjikG$507ec26a04f3d4726cb57c5a2366e3928977987a482d52cebe1685339914b9a939e91db4c78883778b84717f27ba23f42eabe6660cf46acaa0193d73a8ab40e2",
     "user_type": "employee",
@@ -163,5 +155,11 @@
     "employee_name": "Stephanie Young",
     "department": "Design",
     "created_date": "2025-07-31T09:40:42.942199"
+  },
+  "EN1": {
+    "password_hash": "scrypt:32768:8:1$xpBCGBw0WziazKvM$20290b59b3c557c42af9341047b21731c11bebcdca52eae157751ea0373b10cdd347c588cf3b7111772fcf2faf27290e219c7ec1d2f3daa3350feec100617f65",
+    "user_type": "employee",
+    "employee_id": "EN1",
+    "created_date": "2025-08-04T17:06:14.911211"
   }
 }

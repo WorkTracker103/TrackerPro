@@ -1,0 +1,258 @@
+{
+  "date": "2025-08-04",
+  "employee_id": "EN8",
+  "employee_name": "Ashley Thompson",
+  "department": "HR",
+  "summary": {
+    "productivity_score": 100,
+    "total_active_time": 375,
+    "total_break_time": 120,
+    "total_idle_time": 45,
+    "work_score": 225,
+    "distractions": 14
+  },
+  "top_applications": [
+    [
+      "System Idle",
+      11
+    ],
+    [
+      "Zoom",
+      3
+    ],
+    [
+      "IntelliJ IDEA",
+      3
+    ],
+    [
+      "Visual Studio Code",
+      3
+    ],
+    [
+      "Word",
+      2
+    ]
+  ],
+  "timeline": [
+    {
+      "time": "09:00",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    },
+    {
+      "time": "09:15",
+      "activity": "active",
+      "score": 7,
+      "app": "Zoom"
+    },
+    {
+      "time": "09:30",
+      "activity": "active",
+      "score": 6,
+      "app": "Zoom"
+    },
+    {
+      "time": "09:45",
+      "activity": "active",
+      "score": 10,
+      "app": "Excel"
+    },
+    {
+      "time": "10:00",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "10:15",
+      "activity": "active",
+      "score": 4,
+      "app": "Games"
+    },
+    {
+      "time": "10:30",
+      "activity": "active",
+      "score": 9,
+      "app": "Word"
+    },
+    {
+      "time": "10:45",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "11:00",
+      "activity": "active",
+      "score": 6,
+      "app": "Tableau"
+    },
+    {
+      "time": "11:15",
+      "activity": "active",
+      "score": 10,
+      "app": "IntelliJ IDEA"
+    },
+    {
+      "time": "11:30",
+      "activity": "active",
+      "score": 7,
+      "app": "Slack"
+    },
+    {
+      "time": "11:45",
+      "activity": "active",
+      "score": 9,
+      "app": "Figma"
+    },
+    {
+      "time": "12:00",
+      "activity": "active",
+      "score": 10,
+      "app": "Slack"
+    },
+    {
+      "time": "12:15",
+      "activity": "active",
+      "score": 7,
+      "app": "Chrome - Work"
+    },
+    {
+      "time": "12:30",
+      "activity": "active",
+      "score": 8,
+      "app": "PowerPoint"
+    },
+    {
+      "time": "12:45",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "13:00",
+      "activity": "active",
+      "score": 10,
+      "app": "Zoom"
+    },
+    {
+      "time": "13:15",
+      "activity": "break",
+      "score": 3,
+      "app": "System Idle"
+    },
+    {
+      "time": "13:30",
+      "activity": "active",
+      "score": 7,
+      "app": "Photoshop"
+    },
+    {
+      "time": "13:45",
+      "activity": "active",
+      "score": 10,
+      "app": "SAP"
+    },
+    {
+      "time": "14:00",
+      "activity": "active",
+      "score": 10,
+      "app": "Tableau"
+    },
+    {
+      "time": "14:15",
+      "activity": "active",
+      "score": 9,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "14:30",
+      "activity": "active",
+      "score": 10,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "14:45",
+      "activity": "active",
+      "score": 10,
+      "app": "Visual Studio Code"
+    },
+    {
+      "time": "15:00",
+      "activity": "sleep",
+      "score": 0,
+      "app": "System Idle"
+    },
+    {
+      "time": "15:15",
+      "activity": "active",
+      "score": 7,
+      "app": "IntelliJ IDEA"
+    },
+    {
+      "time": "15:30",
+      "activity": "active",
+      "score": 10,
+      "app": "Microsoft Teams"
+    },
+    {
+      "time": "15:45",
+      "activity": "active",
+      "score": 9,
+      "app": "Word"
+    },
+    {
+      "time": "16:00",
+      "activity": "active",
+      "score": 7,
+      "app": "IntelliJ IDEA"
+    },
+    {
+      "time": "16:15",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    },
+    {
+      "time": "16:30",
+      "activity": "active",
+      "score": 10,
+      "app": "Jupyter Notebook"
+    },
+    {
+      "time": "16:45",
+      "activity": "break",
+      "score": 1,
+      "app": "System Idle"
+    },
+    {
+      "time": "17:00",
+      "activity": "sleep",
+      "score": 0,
+      "app": "System Idle"
+    },
+    {
+      "time": "17:15",
+      "activity": "active",
+      "score": 6,
+      "app": "Jupyter Notebook"
+    },
+    {
+      "time": "17:30",
+      "activity": "sleep",
+      "score": 0,
+      "app": "System Idle"
+    },
+    {
+      "time": "17:45",
+      "activity": "break",
+      "score": 2,
+      "app": "System Idle"
+    }
+  ],
+  "performance_grade": "Excellent",
+  "recommendations": [
+    "Excellent performance! Keep up the good work"
+  ]
+}
