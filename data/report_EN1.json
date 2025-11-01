@@ -1,9 +1,156 @@
 {
-  "entries": [],
-  "total_work_time": 0,
-  "total_break_time": 0,
-  "employee_name": "Employee EN1",
-  "employee_id": "EN1",
-  "department": "Unknown",
-  "last_updated": "2025-08-07T14:25:42.842517"
+  "entries": [
+    {
+      "timestamp": "2025-11-01T02:39:11.119472",
+      "time_block": "2025-11-01 02:39",
+      "activity": "active",
+      "work_done_score": 96,
+      "distraction_flags": 1,
+      "tab_title": "VS Code - main.py",
+      "application": "Email Client",
+      "screenshot_path": "screenshots/EN1_0.png"
+    },
+    {
+      "timestamp": "2025-11-01T03:39:11.119472",
+      "time_block": "2025-11-01 03:39",
+      "activity": "active",
+      "work_done_score": 72,
+      "distraction_flags": 1,
+      "tab_title": "Excel - Reports",
+      "application": "Excel",
+      "screenshot_path": "screenshots/EN1_1.png"
+    },
+    {
+      "timestamp": "2025-11-01T04:39:11.119472",
+      "time_block": "2025-11-01 04:39",
+      "activity": "active",
+      "work_done_score": 81,
+      "distraction_flags": 0,
+      "tab_title": "Excel - Reports",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN1_2.png"
+    },
+    {
+      "timestamp": "2025-11-01T05:39:11.119472",
+      "time_block": "2025-11-01 05:39",
+      "activity": "active",
+      "work_done_score": 61,
+      "distraction_flags": 0,
+      "tab_title": "VS Code - main.py",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN1_3.png"
+    },
+    {
+      "timestamp": "2025-11-01T06:39:11.119472",
+      "time_block": "2025-11-01 06:39",
+      "activity": "active",
+      "work_done_score": 66,
+      "distraction_flags": 2,
+      "tab_title": "Chrome - Project Dashboard",
+      "application": "Slack",
+      "screenshot_path": "screenshots/EN1_4.png"
+    },
+    {
+      "timestamp": "2025-11-01T07:39:11.119472",
+      "time_block": "2025-11-01 07:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Excel - Reports",
+      "application": "Email Client",
+      "screenshot_path": "screenshots/EN1_5.png"
+    },
+    {
+      "timestamp": "2025-11-01T08:39:11.119472",
+      "time_block": "2025-11-01 08:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Slack",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN1_6.png"
+    },
+    {
+      "timestamp": "2025-11-01T09:39:11.119472",
+      "time_block": "2025-11-01 09:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Excel - Reports",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN1_7.png"
+    },
+    {
+      "timestamp": "2025-11-01T10:39:11.119472",
+      "time_block": "2025-11-01 10:39",
+      "activity": "active",
+      "work_done_score": 64,
+      "distraction_flags": 1,
+      "tab_title": "Slack",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN1_8.png"
+    },
+    {
+      "timestamp": "2025-11-01T11:39:11.119472",
+      "time_block": "2025-11-01 11:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Excel - Reports",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN1_9.png"
+    },
+    {
+      "timestamp": "2025-11-01T12:39:11.119472",
+      "time_block": "2025-11-01 12:39",
+      "activity": "active",
+      "work_done_score": 72,
+      "distraction_flags": 1,
+      "tab_title": "Slack",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN1_10.png"
+    },
+    {
+      "timestamp": "2025-11-01T13:39:11.119472",
+      "time_block": "2025-11-01 13:39",
+      "activity": "active",
+      "work_done_score": 85,
+      "distraction_flags": 0,
+      "tab_title": "Excel - Reports",
+      "application": "Slack",
+      "screenshot_path": "screenshots/EN1_11.png"
+    },
+    {
+      "timestamp": "2025-11-01T14:39:11.119472",
+      "time_block": "2025-11-01 14:39",
+      "activity": "active",
+      "work_done_score": 64,
+      "distraction_flags": 1,
+      "tab_title": "Excel - Reports",
+      "application": "Excel",
+      "screenshot_path": "screenshots/EN1_12.png"
+    },
+    {
+      "timestamp": "2025-11-01T15:39:11.119472",
+      "time_block": "2025-11-01 15:39",
+      "activity": "active",
+      "work_done_score": 71,
+      "distraction_flags": 2,
+      "tab_title": "VS Code - main.py",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN1_13.png"
+    },
+    {
+      "timestamp": "2025-11-01T16:39:11.119472",
+      "time_block": "2025-11-01 16:39",
+      "activity": "active",
+      "work_done_score": 70,
+      "distraction_flags": 1,
+      "tab_title": "Slack",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN1_14.png"
+    }
+  ],
+  "total_work_time": 660,
+  "total_break_time": 60
 }

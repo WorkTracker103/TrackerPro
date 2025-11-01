@@ -1,9 +1,126 @@
 {
-  "entries": [],
-  "total_work_time": 0,
-  "total_break_time": 0,
-  "employee_name": "Anthony Lewis",
-  "employee_id": "EN15",
-  "department": "Operations",
-  "last_updated": "2025-08-07T14:25:42.841197"
+  "entries": [
+    {
+      "timestamp": "2025-11-01T05:39:23.895098",
+      "time_block": "2025-11-01 05:39",
+      "activity": "active",
+      "work_done_score": 86,
+      "distraction_flags": 1,
+      "tab_title": "Notion - Notes",
+      "application": "Gmail",
+      "screenshot_path": "screenshots/EN15_0.png"
+    },
+    {
+      "timestamp": "2025-11-01T06:39:23.895098",
+      "time_block": "2025-11-01 06:39",
+      "activity": "active",
+      "work_done_score": 83,
+      "distraction_flags": 3,
+      "tab_title": "Jira - Task Tracker",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN15_1.png"
+    },
+    {
+      "timestamp": "2025-11-01T07:39:23.895098",
+      "time_block": "2025-11-01 07:39",
+      "activity": "active",
+      "work_done_score": 83,
+      "distraction_flags": 3,
+      "tab_title": "Figma - Design",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN15_2.png"
+    },
+    {
+      "timestamp": "2025-11-01T08:39:23.895098",
+      "time_block": "2025-11-01 08:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Figma - Design",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN15_3.png"
+    },
+    {
+      "timestamp": "2025-11-01T09:39:23.895098",
+      "time_block": "2025-11-01 09:39",
+      "activity": "active",
+      "work_done_score": 73,
+      "distraction_flags": 2,
+      "tab_title": "VS Code - main.py",
+      "application": "Jira",
+      "screenshot_path": "screenshots/EN15_4.png"
+    },
+    {
+      "timestamp": "2025-11-01T10:39:23.895098",
+      "time_block": "2025-11-01 10:39",
+      "activity": "active",
+      "work_done_score": 75,
+      "distraction_flags": 0,
+      "tab_title": "Notion - Notes",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN15_5.png"
+    },
+    {
+      "timestamp": "2025-11-01T11:39:23.895098",
+      "time_block": "2025-11-01 11:39",
+      "activity": "active",
+      "work_done_score": 71,
+      "distraction_flags": 0,
+      "tab_title": "VS Code - main.py",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN15_6.png"
+    },
+    {
+      "timestamp": "2025-11-01T12:39:23.895098",
+      "time_block": "2025-11-01 12:39",
+      "activity": "active",
+      "work_done_score": 71,
+      "distraction_flags": 1,
+      "tab_title": "Chrome - Documentation",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN15_7.png"
+    },
+    {
+      "timestamp": "2025-11-01T13:39:23.895098",
+      "time_block": "2025-11-01 13:39",
+      "activity": "active",
+      "work_done_score": 75,
+      "distraction_flags": 2,
+      "tab_title": "VS Code - main.py",
+      "application": "Gmail",
+      "screenshot_path": "screenshots/EN15_8.png"
+    },
+    {
+      "timestamp": "2025-11-01T14:39:23.895098",
+      "time_block": "2025-11-01 14:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "VS Code - main.py",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN15_9.png"
+    },
+    {
+      "timestamp": "2025-11-01T15:39:23.895098",
+      "time_block": "2025-11-01 15:39",
+      "activity": "active",
+      "work_done_score": 81,
+      "distraction_flags": 1,
+      "tab_title": "Chrome - Documentation",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN15_10.png"
+    },
+    {
+      "timestamp": "2025-11-01T16:39:23.895098",
+      "time_block": "2025-11-01 16:39",
+      "activity": "active",
+      "work_done_score": 74,
+      "distraction_flags": 2,
+      "tab_title": "Gmail - Email",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN15_11.png"
+    }
+  ],
+  "total_work_time": 600,
+  "total_break_time": 30
 }

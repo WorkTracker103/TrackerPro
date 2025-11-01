@@ -1,9 +1,216 @@
 {
-  "entries": [],
-  "total_work_time": 0,
-  "total_break_time": 0,
-  "employee_name": "Emily Wilson",
-  "employee_id": "EN4",
-  "department": "Development",
-  "last_updated": "2025-08-07T14:25:42.838533"
+  "entries": [
+    {
+      "timestamp": "2025-10-31T20:39:11.124577",
+      "time_block": "2025-10-31 20:39",
+      "activity": "active",
+      "work_done_score": 99,
+      "distraction_flags": 1,
+      "tab_title": "Chrome - Project Dashboard",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN4_0.png"
+    },
+    {
+      "timestamp": "2025-10-31T21:39:11.124577",
+      "time_block": "2025-10-31 21:39",
+      "activity": "active",
+      "work_done_score": 92,
+      "distraction_flags": 2,
+      "tab_title": "Chrome - Project Dashboard",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN4_1.png"
+    },
+    {
+      "timestamp": "2025-10-31T22:39:11.124577",
+      "time_block": "2025-10-31 22:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "VS Code - main.py",
+      "application": "Email Client",
+      "screenshot_path": "screenshots/EN4_2.png"
+    },
+    {
+      "timestamp": "2025-10-31T23:39:11.124577",
+      "time_block": "2025-10-31 23:39",
+      "activity": "active",
+      "work_done_score": 94,
+      "distraction_flags": 1,
+      "tab_title": "Email Client",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN4_3.png"
+    },
+    {
+      "timestamp": "2025-11-01T00:39:11.124577",
+      "time_block": "2025-11-01 00:39",
+      "activity": "active",
+      "work_done_score": 97,
+      "distraction_flags": 2,
+      "tab_title": "Chrome - Project Dashboard",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN4_4.png"
+    },
+    {
+      "timestamp": "2025-11-01T01:39:11.124577",
+      "time_block": "2025-11-01 01:39",
+      "activity": "active",
+      "work_done_score": 87,
+      "distraction_flags": 2,
+      "tab_title": "Chrome - Project Dashboard",
+      "application": "Email Client",
+      "screenshot_path": "screenshots/EN4_5.png"
+    },
+    {
+      "timestamp": "2025-11-01T02:39:11.124577",
+      "time_block": "2025-11-01 02:39",
+      "activity": "active",
+      "work_done_score": 86,
+      "distraction_flags": 2,
+      "tab_title": "Email Client",
+      "application": "Slack",
+      "screenshot_path": "screenshots/EN4_6.png"
+    },
+    {
+      "timestamp": "2025-11-01T03:39:11.124577",
+      "time_block": "2025-11-01 03:39",
+      "activity": "active",
+      "work_done_score": 83,
+      "distraction_flags": 2,
+      "tab_title": "Slack",
+      "application": "Excel",
+      "screenshot_path": "screenshots/EN4_7.png"
+    },
+    {
+      "timestamp": "2025-11-01T04:39:11.124577",
+      "time_block": "2025-11-01 04:39",
+      "activity": "active",
+      "work_done_score": 70,
+      "distraction_flags": 1,
+      "tab_title": "Chrome - Project Dashboard",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN4_8.png"
+    },
+    {
+      "timestamp": "2025-11-01T05:39:11.124577",
+      "time_block": "2025-11-01 05:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Chrome - Documentation",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN4_9.png"
+    },
+    {
+      "timestamp": "2025-11-01T06:39:11.124577",
+      "time_block": "2025-11-01 06:39",
+      "activity": "active",
+      "work_done_score": 82,
+      "distraction_flags": 0,
+      "tab_title": "VS Code - main.py",
+      "application": "Excel",
+      "screenshot_path": "screenshots/EN4_10.png"
+    },
+    {
+      "timestamp": "2025-11-01T07:39:11.124577",
+      "time_block": "2025-11-01 07:39",
+      "activity": "active",
+      "work_done_score": 93,
+      "distraction_flags": 2,
+      "tab_title": "Slack",
+      "application": "Email Client",
+      "screenshot_path": "screenshots/EN4_11.png"
+    },
+    {
+      "timestamp": "2025-11-01T08:39:11.124577",
+      "time_block": "2025-11-01 08:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Excel - Reports",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN4_12.png"
+    },
+    {
+      "timestamp": "2025-11-01T09:39:11.124577",
+      "time_block": "2025-11-01 09:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Email Client",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN4_13.png"
+    },
+    {
+      "timestamp": "2025-11-01T10:39:11.124577",
+      "time_block": "2025-11-01 10:39",
+      "activity": "active",
+      "work_done_score": 86,
+      "distraction_flags": 1,
+      "tab_title": "Chrome - Documentation",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN4_14.png"
+    },
+    {
+      "timestamp": "2025-11-01T11:39:11.124577",
+      "time_block": "2025-11-01 11:39",
+      "activity": "active",
+      "work_done_score": 93,
+      "distraction_flags": 2,
+      "tab_title": "Email Client",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN4_15.png"
+    },
+    {
+      "timestamp": "2025-11-01T12:39:11.124577",
+      "time_block": "2025-11-01 12:39",
+      "activity": "active",
+      "work_done_score": 78,
+      "distraction_flags": 2,
+      "tab_title": "Email Client",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN4_16.png"
+    },
+    {
+      "timestamp": "2025-11-01T13:39:11.124577",
+      "time_block": "2025-11-01 13:39",
+      "activity": "active",
+      "work_done_score": 88,
+      "distraction_flags": 0,
+      "tab_title": "VS Code - main.py",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN4_17.png"
+    },
+    {
+      "timestamp": "2025-11-01T14:39:11.124577",
+      "time_block": "2025-11-01 14:39",
+      "activity": "active",
+      "work_done_score": 96,
+      "distraction_flags": 2,
+      "tab_title": "Email Client",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN4_18.png"
+    },
+    {
+      "timestamp": "2025-11-01T15:39:11.124577",
+      "time_block": "2025-11-01 15:39",
+      "activity": "active",
+      "work_done_score": 60,
+      "distraction_flags": 1,
+      "tab_title": "Excel - Reports",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN4_19.png"
+    },
+    {
+      "timestamp": "2025-11-01T16:39:11.124577",
+      "time_block": "2025-11-01 16:39",
+      "activity": "active",
+      "work_done_score": 62,
+      "distraction_flags": 0,
+      "tab_title": "Chrome - Documentation",
+      "application": "Excel",
+      "screenshot_path": "screenshots/EN4_20.png"
+    }
+  ],
+  "total_work_time": 1020,
+  "total_break_time": 60
 }

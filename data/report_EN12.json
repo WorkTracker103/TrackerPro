@@ -1,9 +1,206 @@
 {
-  "entries": [],
-  "total_work_time": 0,
-  "total_break_time": 0,
-  "employee_name": "Lisa Miller",
-  "employee_id": "EN12",
-  "department": "Design",
-  "last_updated": "2025-08-07T14:25:42.840366"
+  "entries": [
+    {
+      "timestamp": "2025-10-31T21:39:23.890779",
+      "time_block": "2025-10-31 21:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Slack - Team Chat",
+      "application": "Jira",
+      "screenshot_path": "screenshots/EN12_0.png"
+    },
+    {
+      "timestamp": "2025-10-31T22:39:23.890779",
+      "time_block": "2025-10-31 22:39",
+      "activity": "active",
+      "work_done_score": 92,
+      "distraction_flags": 3,
+      "tab_title": "Figma - Design",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN12_1.png"
+    },
+    {
+      "timestamp": "2025-10-31T23:39:23.890779",
+      "time_block": "2025-10-31 23:39",
+      "activity": "active",
+      "work_done_score": 79,
+      "distraction_flags": 1,
+      "tab_title": "Zoom - Meeting",
+      "application": "Zoom",
+      "screenshot_path": "screenshots/EN12_2.png"
+    },
+    {
+      "timestamp": "2025-11-01T00:39:23.890779",
+      "time_block": "2025-11-01 00:39",
+      "activity": "active",
+      "work_done_score": 82,
+      "distraction_flags": 0,
+      "tab_title": "Jira - Task Tracker",
+      "application": "Jira",
+      "screenshot_path": "screenshots/EN12_3.png"
+    },
+    {
+      "timestamp": "2025-11-01T01:39:23.890779",
+      "time_block": "2025-11-01 01:39",
+      "activity": "active",
+      "work_done_score": 84,
+      "distraction_flags": 1,
+      "tab_title": "Notion - Notes",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN12_4.png"
+    },
+    {
+      "timestamp": "2025-11-01T02:39:23.890779",
+      "time_block": "2025-11-01 02:39",
+      "activity": "active",
+      "work_done_score": 90,
+      "distraction_flags": 3,
+      "tab_title": "Figma - Design",
+      "application": "Gmail",
+      "screenshot_path": "screenshots/EN12_5.png"
+    },
+    {
+      "timestamp": "2025-11-01T03:39:23.890779",
+      "time_block": "2025-11-01 03:39",
+      "activity": "active",
+      "work_done_score": 96,
+      "distraction_flags": 2,
+      "tab_title": "Zoom - Meeting",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN12_6.png"
+    },
+    {
+      "timestamp": "2025-11-01T04:39:23.890779",
+      "time_block": "2025-11-01 04:39",
+      "activity": "active",
+      "work_done_score": 78,
+      "distraction_flags": 2,
+      "tab_title": "Zoom - Meeting",
+      "application": "Gmail",
+      "screenshot_path": "screenshots/EN12_7.png"
+    },
+    {
+      "timestamp": "2025-11-01T05:39:23.890779",
+      "time_block": "2025-11-01 05:39",
+      "activity": "active",
+      "work_done_score": 97,
+      "distraction_flags": 0,
+      "tab_title": "Figma - Design",
+      "application": "Excel",
+      "screenshot_path": "screenshots/EN12_8.png"
+    },
+    {
+      "timestamp": "2025-11-01T06:39:23.890779",
+      "time_block": "2025-11-01 06:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Slack - Team Chat",
+      "application": "Gmail",
+      "screenshot_path": "screenshots/EN12_9.png"
+    },
+    {
+      "timestamp": "2025-11-01T07:39:23.890779",
+      "time_block": "2025-11-01 07:39",
+      "activity": "active",
+      "work_done_score": 73,
+      "distraction_flags": 3,
+      "tab_title": "Figma - Design",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN12_10.png"
+    },
+    {
+      "timestamp": "2025-11-01T08:39:23.890779",
+      "time_block": "2025-11-01 08:39",
+      "activity": "active",
+      "work_done_score": 97,
+      "distraction_flags": 1,
+      "tab_title": "Notion - Notes",
+      "application": "Figma",
+      "screenshot_path": "screenshots/EN12_11.png"
+    },
+    {
+      "timestamp": "2025-11-01T09:39:23.890779",
+      "time_block": "2025-11-01 09:39",
+      "activity": "active",
+      "work_done_score": 76,
+      "distraction_flags": 2,
+      "tab_title": "Jira - Task Tracker",
+      "application": "Notion",
+      "screenshot_path": "screenshots/EN12_12.png"
+    },
+    {
+      "timestamp": "2025-11-01T10:39:23.890779",
+      "time_block": "2025-11-01 10:39",
+      "activity": "active",
+      "work_done_score": 94,
+      "distraction_flags": 3,
+      "tab_title": "Notion - Notes",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN12_13.png"
+    },
+    {
+      "timestamp": "2025-11-01T11:39:23.890779",
+      "time_block": "2025-11-01 11:39",
+      "activity": "active",
+      "work_done_score": 77,
+      "distraction_flags": 1,
+      "tab_title": "VS Code - main.py",
+      "application": "VS Code",
+      "screenshot_path": "screenshots/EN12_14.png"
+    },
+    {
+      "timestamp": "2025-11-01T12:39:23.890779",
+      "time_block": "2025-11-01 12:39",
+      "activity": "active",
+      "work_done_score": 75,
+      "distraction_flags": 1,
+      "tab_title": "Gmail - Email",
+      "application": "Zoom",
+      "screenshot_path": "screenshots/EN12_15.png"
+    },
+    {
+      "timestamp": "2025-11-01T13:39:23.890779",
+      "time_block": "2025-11-01 13:39",
+      "activity": "active",
+      "work_done_score": 95,
+      "distraction_flags": 0,
+      "tab_title": "Jira - Task Tracker",
+      "application": "Gmail",
+      "screenshot_path": "screenshots/EN12_16.png"
+    },
+    {
+      "timestamp": "2025-11-01T14:39:23.890779",
+      "time_block": "2025-11-01 14:39",
+      "activity": "active",
+      "work_done_score": 86,
+      "distraction_flags": 3,
+      "tab_title": "Gmail - Email",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN12_17.png"
+    },
+    {
+      "timestamp": "2025-11-01T15:39:23.890779",
+      "time_block": "2025-11-01 15:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Jira - Task Tracker",
+      "application": "Zoom",
+      "screenshot_path": "screenshots/EN12_18.png"
+    },
+    {
+      "timestamp": "2025-11-01T16:39:23.890779",
+      "time_block": "2025-11-01 16:39",
+      "activity": "break",
+      "work_done_score": 0,
+      "distraction_flags": 0,
+      "tab_title": "Zoom - Meeting",
+      "application": "Chrome",
+      "screenshot_path": "screenshots/EN12_19.png"
+    }
+  ],
+  "total_work_time": 960,
+  "total_break_time": 60
 }
