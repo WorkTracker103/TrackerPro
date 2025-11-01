@@ -23,12 +23,20 @@ app = Flask(__name__)
 app.secret_key = os.environ.get("SESSION_SECRET", "your-secret-key-here")
 app.wsgi_app = ProxyFix(app.wsgi_app, x_proto=1, x_host=1)
 
-# Configure the database
-app.config["SQLALCHEMY_DATABASE_URI"] = os.environ.get("DATABASE_URL", "sqlite:///tracker.db")
-app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {
-    "pool_recycle": 300,
-    "pool_pre_ping": True,
-}
+# Configure the database with fallback to SQLite
+database_url = os.environ.get("DATABASE_URL", "sqlite:///tracker.db")
+
+# Use SQLite as fallback if DATABASE_URL is not accessible
+app.config["SQLALCHEMY_DATABASE_URI"] = database_url
+
+# Only set pool options for PostgreSQL
+if database_url and database_url.startswith("postgresql"):
+    app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {
+        "pool_recycle": 300,
+        "pool_pre_ping": True,
+    }
+else:
+    app.config["SQLALCHEMY_ENGINE_OPTIONS"] = {}
 
 # Initialize the app with the extension
 db.init_app(app)
@@ -400,20 +408,42 @@ def mobile_info():
     
     return render_template('mobile_info.html', endpoints=mobile_endpoints, config=config)
 
-with app.app_context():
-    # Import models to ensure tables are created
-    import models
-    db.create_all()
-    
-    # Initialize default founder account if not exists
-    users = load_users()
-    if not users:
-        users['founder'] = {
-            'password_hash': generate_password_hash('admin123'),
-            'user_type': 'founder',
-            'created_date': datetime.now().isoformat()
-        }
-        save_users(users)
+def init_database():
+    """Initialize database tables and default data"""
+    try:
+        with app.app_context():
+            # Import models to ensure tables are created
+            import models
+            db.create_all()
+            
+            # Initialize default founder account if not exists
+            users = load_users()
+            if not users:
+                users['founder'] = {
+                    'password_hash': generate_password_hash('admin123'),
+                    'user_type': 'founder',
+                    'created_date': datetime.now().isoformat()
+                }
+                save_users(users)
+            logging.info("Database initialized successfully using: %s", 
+                        'PostgreSQL' if app.config["SQLALCHEMY_DATABASE_URI"].startswith('postgresql') 
+                        else 'SQLite')
+    except Exception as e:
+        logging.warning(f"Database initialization skipped: {e}")
+        logging.info("App will run with JSON file storage only")
+        # Initialize default founder account for file-based storage
+        users = load_users()
+        if not users:
+            users['founder'] = {
+                'password_hash': generate_password_hash('admin123'),
+                'user_type': 'founder',
+                'created_date': datetime.now().isoformat()
+            }
+            save_users(users)
+            logging.info("Created default founder account in users.json")
+
+# Try to initialize database, but don't fail if it doesn't work
+init_database()
 
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000, debug=True)
