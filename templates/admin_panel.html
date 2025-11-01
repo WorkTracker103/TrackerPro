@@ -3,119 +3,178 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Admin Panel - Employee Tracker</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <title>Admin Panel - Employee Tracker Pro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://unpkg.com/feather-icons"></script>
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+    <!-- Modern Navigation -->
+    <nav class="navbar navbar-expand-lg sticky-top">
         <div class="container-fluid">
-            <a class="navbar-brand" href="/dashboard">
-                <i class="fas fa-chart-line me-2"></i>Employee Tracker
-            </a>
-            <div class="navbar-nav ms-auto">
-                <a class="nav-link" href="/dashboard">
-                    <i class="fas fa-home me-1"></i>Dashboard
-                </a>
-                <a class="nav-link" href="/compare">
-                    <i class="fas fa-users me-1"></i>Compare
-                </a>
-                <a class="nav-link active" href="/admin">
-                    <i class="fas fa-cog me-1"></i>Admin
-                </a>
-                <a class="nav-link" href="/logout">
-                    <i class="fas fa-sign-out-alt me-1"></i>Logout
-                </a>
+            <a class="navbar-brand" href="/dashboard">Employee Tracker Pro</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="/dashboard">
+                            <i data-feather="home" style="width: 16px; height: 16px;"></i> Dashboard
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/compare">
+                            <i data-feather="bar-chart-2" style="width: 16px; height: 16px;"></i> Rankings
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/daily_reports">
+                            <i data-feather="file-text" style="width: 16px; height: 16px;"></i> Reports
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/mobile_info">
+                            <i data-feather="smartphone" style="width: 16px; height: 16px;"></i> Mobile
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="/admin">
+                            <i data-feather="settings" style="width: 16px; height: 16px;"></i> Admin
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/logout">
+                            <i data-feather="log-out" style="width: 16px; height: 16px;"></i> Logout
+                        </a>
+                    </li>
+                </ul>
             </div>
         </div>
     </nav>
 
-    <div class="container-fluid mt-4">
-        <div class="row">
+    <div class="container-fluid" style="padding: 2rem;">
+        <!-- Header -->
+        <div class="row mb-4 fade-in-up">
             <div class="col-12">
-                <div class="d-flex justify-content-between align-items-center mb-4">
-                    <h2>
-                        <i class="fas fa-cog me-2"></i>Admin Control Panel
-                    </h2>
-                    <div class="text-muted">
-                        <i class="fas fa-crown me-1"></i>Founder Dashboard
+                <h1 style="font-size: 2.5rem; font-weight: 800; background: linear-gradient(135deg, var(--primary), var(--secondary)); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">
+                    <i data-feather="shield" style="width: 40px; height: 40px; vertical-align: middle; color: var(--primary);"></i>
+                    Admin Control Panel
+                </h1>
+                <p style="color: var(--gray-600); font-weight: 500;">Manage system settings and employees</p>
+            </div>
+        </div>
+
+        <!-- Quick Stats -->
+        <div class="row g-4 mb-4">
+            <div class="col-lg-3 col-md-6 fade-in-up" style="animation-delay: 0.1s;">
+                <div class="card" style="border-left: 4px solid var(--primary);">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div>
+                                <p style="color: var(--gray-600); font-weight: 600; font-size: 0.875rem; text-transform: uppercase; margin-bottom: 0.5rem;">Total Employees</p>
+                                <h2 style="font-size: 2.5rem; font-weight: 800; margin: 0; color: var(--primary);">{{ employees|length }}</h2>
+                            </div>
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, rgba(99, 102, 241, 0.1), rgba(139, 92, 246, 0.1)); border-radius: 1rem; display: flex; align-items: center; justify-content: center;">
+                                <i data-feather="users" style="width: 30px; height: 30px; color: var(--primary);"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 fade-in-up" style="animation-delay: 0.2s;">
+                <div class="card" style="border-left: 4px solid var(--success);">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div>
+                                <p style="color: var(--gray-600); font-weight: 600; font-size: 0.875rem; text-transform: uppercase; margin-bottom: 0.5rem;">License Type</p>
+                                <h3 style="font-size: 1.5rem; font-weight: 800; margin: 0; color: var(--success);">{{ config.license_type|default('Perpetual')|title }}</h3>
+                            </div>
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, rgba(16, 185, 129, 0.1), rgba(5, 150, 105, 0.1)); border-radius: 1rem; display: flex; align-items: center; justify-content: center;">
+                                <i data-feather="check-circle" style="width: 30px; height: 30px; color: var(--success);"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 fade-in-up" style="animation-delay: 0.3s;">
+                <div class="card" style="border-left: 4px solid var(--warning);">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div>
+                                <p style="color: var(--gray-600); font-weight: 600; font-size: 0.875rem; text-transform: uppercase; margin-bottom: 0.5rem;">Break Time</p>
+                                <h2 style="font-size: 2.5rem; font-weight: 800; margin: 0; color: var(--warning);">{{ config.break_time_minutes }}</h2>
+                            </div>
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, rgba(245, 158, 11, 0.1), rgba(217, 119, 6, 0.1)); border-radius: 1rem; display: flex; align-items: center; justify-content: center;">
+                                <i data-feather="coffee" style="width: 30px; height: 30px; color: var(--warning);"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 fade-in-up" style="animation-delay: 0.4s;">
+                <div class="card" style="border-left: 4px solid var(--info);">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center justify-content-between">
+                            <div>
+                                <p style="color: var(--gray-600); font-weight: 600; font-size: 0.875rem; text-transform: uppercase; margin-bottom: 0.5rem;">Screenshot Interval</p>
+                                <h2 style="font-size: 2.5rem; font-weight: 800; margin: 0; color: var(--info);">{{ config.screenshot_interval_minutes }}m</h2>
+                            </div>
+                            <div style="width: 60px; height: 60px; background: linear-gradient(135deg, rgba(6, 182, 212, 0.1), rgba(8, 145, 178, 0.1)); border-radius: 1rem; display: flex; align-items: center; justify-content: center;">
+                                <i data-feather="camera" style="width: 30px; height: 30px; color: var(--info);"></i>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="row">
+        <div class="row g-4">
             <!-- System Configuration -->
-            <div class="col-lg-6 mb-4">
+            <div class="col-lg-6 fade-in-up" style="animation-delay: 0.5s;">
                 <div class="card">
                     <div class="card-header">
-                        <h5 class="mb-0">
-                            <i class="fas fa-sliders-h me-2"></i>System Configuration
+                        <h5 style="margin: 0;">
+                            <i data-feather="sliders" style="width: 20px; height: 20px;"></i>
+                            System Configuration
                         </h5>
                     </div>
                     <div class="card-body">
                         <form action="/admin/update_config" method="POST">
                             <div class="mb-3">
-                                <label for="break_time_minutes" class="form-label">
-                                    <i class="fas fa-coffee me-1"></i>Break Time (minutes)
+                                <label class="form-label">
+                                    <i data-feather="coffee" style="width: 16px; height: 16px;"></i> Break Time (minutes)
                                 </label>
-                                <input type="number" class="form-control" id="break_time_minutes" 
-                                       name="break_time_minutes" value="{{ config.break_time_minutes }}" min="0" max="120">
-                                <div class="form-text">Maximum allowed break time per session</div>
+                                <input type="number" class="form-control" name="break_time_minutes" value="{{ config.break_time_minutes }}" min="0" max="120">
+                                <small style="color: var(--gray-500);">Maximum allowed break time per session</small>
                             </div>
 
                             <div class="mb-3">
-                                <label for="auto_sleep_minutes" class="form-label">
-                                    <i class="fas fa-moon me-1"></i>Auto Sleep Threshold (minutes)
+                                <label class="form-label">
+                                    <i data-feather="moon" style="width: 16px; height: 16px;"></i> Auto Sleep Threshold (minutes)
                                 </label>
-                                <input type="number" class="form-control" id="auto_sleep_minutes" 
-                                       name="auto_sleep_minutes" value="{{ config.auto_sleep_minutes }}" min="1" max="60">
-                                <div class="form-text">Inactivity time before switching to sleep mode</div>
+                                <input type="number" class="form-control" name="auto_sleep_minutes" value="{{ config.auto_sleep_minutes }}" min="1" max="60">
+                                <small style="color: var(--gray-500);">Inactivity time before switching to sleep mode</small>
                             </div>
 
                             <div class="mb-3">
-                                <label for="screenshot_interval_minutes" class="form-label">
-                                    <i class="fas fa-camera me-1"></i>Screenshot Interval (minutes)
+                                <label class="form-label">
+                                    <i data-feather="camera" style="width: 16px; height: 16px;"></i> Screenshot Interval (minutes)
                                 </label>
-                                <input type="number" class="form-control" id="screenshot_interval_minutes" 
-                                       name="screenshot_interval_minutes" value="{{ config.screenshot_interval_minutes }}" min="1" max="30">
-                                <div class="form-text">How often to capture screenshots</div>
+                                <input type="number" class="form-control" name="screenshot_interval_minutes" value="{{ config.screenshot_interval_minutes }}" min="1" max="30">
+                                <small style="color: var(--gray-500);">How often to capture screenshots</small>
                             </div>
 
-                            <div class="mb-3">
-                                <label for="company_name" class="form-label">
-                                    <i class="fas fa-building me-1"></i>Company Name
+                            <div class="mb-4">
+                                <label class="form-label">
+                                    <i data-feather="briefcase" style="width: 16px; height: 16px;"></i> Company Name
                                 </label>
-                                <input type="text" class="form-control" id="company_name" 
-                                       name="company_name" value="{{ config.company_name or 'Your Company' }}">
-                                <div class="form-text">Your company name for reports and branding</div>
+                                <input type="text" class="form-control" name="company_name" value="{{ config.company_name or 'Your Company' }}">
+                                <small style="color: var(--gray-500);">Your company name for reports and branding</small>
                             </div>
 
-                            <div class="mb-3">
-                                <div class="form-check">
-                                    <input class="form-check-input" type="checkbox" id="auto_cleanup_data" 
-                                           name="auto_cleanup_data" {{ 'checked' if config.get('auto_cleanup_data', True) }}>
-                                    <label class="form-check-label" for="auto_cleanup_data">
-                                        <i class="fas fa-broom me-1"></i>Auto cleanup old data daily
-                                    </label>
-                                    <div class="form-text">Automatically generate reports and clean old data/screenshots</div>
-                                </div>
-                            </div>
-
-                            <div class="mb-3">
-                                <div class="form-check">
-                                    <input class="form-check-input" type="checkbox" id="daily_email_reports" 
-                                           name="daily_email_reports" {{ 'checked' if config.get('daily_email_reports', True) }}>
-                                    <label class="form-check-label" for="daily_email_reports">
-                                        <i class="fas fa-envelope me-1"></i>Send daily email reports
-                                    </label>
-                                    <div class="form-text">Email daily productivity reports to employees and founders</div>
-                                </div>
-                            </div>
-
-                            <button type="submit" class="btn btn-primary">
-                                <i class="fas fa-save me-1"></i>Update Configuration
+                            <button type="submit" class="btn btn-primary w-100">
+                                <i data-feather="save" style="width: 16px; height: 16px;"></i> Save Configuration
                             </button>
                         </form>
                     </div>
@@ -123,84 +182,69 @@
             </div>
 
             <!-- Employee Management -->
-            <div class="col-lg-6 mb-4">
+            <div class="col-lg-6 fade-in-up" style="animation-delay: 0.6s;">
                 <div class="card">
                     <div class="card-header">
-                        <h5 class="mb-0">
-                            <i class="fas fa-users-cog me-2"></i>Employee Management
+                        <h5 style="margin: 0;">
+                            <i data-feather="users" style="width: 20px; height: 20px;"></i>
+                            Employee Management
                         </h5>
                     </div>
                     <div class="card-body">
                         <!-- Add New Employee -->
                         <div class="mb-4">
-                            <h6 class="text-primary">
-                                <i class="fas fa-user-plus me-1"></i>Add New Employee
+                            <h6 style="color: var(--primary); font-weight: 700; margin-bottom: 1rem;">
+                                <i data-feather="user-plus" style="width: 16px; height: 16px;"></i> Add New Employee
                             </h6>
                             <form action="/admin/add_employee" method="POST">
-                                <div class="row">
-                                    <div class="col-md-6 mb-2">
-                                        <input type="text" class="form-control" name="employee_id" 
-                                               placeholder="Employee ID (e.g., EN3)" required>
+                                <div class="row g-2 mb-2">
+                                    <div class="col-md-6">
+                                        <input type="text" class="form-control" name="employee_id" placeholder="Employee ID (e.g., EN21)" required>
                                     </div>
-                                    <div class="col-md-6 mb-2">
-                                        <input type="password" class="form-control" name="password" 
-                                               placeholder="Password" required>
+                                    <div class="col-md-6">
+                                        <input type="password" class="form-control" name="password" placeholder="Password" required>
                                     </div>
                                 </div>
-                                <button type="submit" class="btn btn-success btn-sm">
-                                    <i class="fas fa-plus me-1"></i>Add Employee
+                                <button type="submit" class="btn btn-success w-100">
+                                    <i data-feather="plus" style="width: 16px; height: 16px;"></i> Add Employee
                                 </button>
                             </form>
                         </div>
 
                         <!-- Existing Employees -->
                         <div>
-                            <h6 class="text-secondary">
-                                <i class="fas fa-list me-1"></i>Existing Employees
+                            <h6 style="color: var(--gray-700); font-weight: 700; margin-bottom: 1rem;">
+                                <i data-feather="list" style="width: 16px; height: 16px;"></i> Existing Employees ({{ employees|length }})
                             </h6>
                             {% if employees %}
-                            <div class="table-responsive">
-                                <table class="table table-sm">
-                                    <thead>
-                                        <tr>
-                                            <th>Employee ID</th>
-                                            <th>Actions</th>
-                                        </tr>
-                                    </thead>
-                                    <tbody>
-                                        {% for employee in employees %}
-                                        <tr>
-                                            <td>
-                                                <i class="fas fa-user me-1"></i>{{ users.get(employee, {}).get('employee_name', 'Unknown') }} ({{ employee }})
-                                                <br><small class="text-muted">{{ users.get(employee, {}).get('department', 'Unknown Department') }}</small>
-                                            </td>
-                                            <td>
-                                                <div class="btn-group btn-group-sm">
-                                                    <form action="/admin/reset_employee" method="POST" style="display:inline;">
-                                                        <input type="hidden" name="employee_id" value="{{ employee }}">
-                                                        <button type="submit" class="btn btn-warning btn-sm" 
-                                                                onclick="return confirm('Reset data for {{ employee }}?')">
-                                                            <i class="fas fa-redo"></i>
-                                                        </button>
-                                                    </form>
-                                                    <form action="/admin/remove_employee" method="POST" style="display:inline;">
-                                                        <input type="hidden" name="employee_id" value="{{ employee }}">
-                                                        <button type="submit" class="btn btn-danger btn-sm" 
-                                                                onclick="return confirm('Permanently remove {{ employee }}?')">
-                                                            <i class="fas fa-trash"></i>
-                                                        </button>
-                                                    </form>
-                                                </div>
-                                            </td>
-                                        </tr>
-                                        {% endfor %}
-                                    </tbody>
-                                </table>
+                            <div class="activity-list" style="max-height: 400px;">
+                                {% for employee in employees %}
+                                <div class="activity-item">
+                                    <div>
+                                        <div style="font-weight: 700;">{{ users.get(employee, {}).get('employee_name', 'Unknown') }}</div>
+                                        <small style="color: var(--gray-500);">{{ employee }} • {{ users.get(employee, {}).get('department', 'Unknown Dept') }}</small>
+                                    </div>
+                                    <div class="ms-auto">
+                                        <form action="/admin/reset_employee" method="POST" style="display:inline;" onsubmit="return confirm('Reset data for {{ employee }}?')">
+                                            <input type="hidden" name="employee_id" value="{{ employee }}">
+                                            <button type="submit" class="btn btn-sm btn-warning">
+                                                <i data-feather="rotate-cw" style="width: 14px; height: 14px;"></i>
+                                            </button>
+                                        </form>
+                                        <form action="/admin/remove_employee" method="POST" style="display:inline;" onsubmit="return confirm('Permanently remove {{ employee }}?')">
+                                            <input type="hidden" name="employee_id" value="{{ employee }}">
+                                            <button type="submit" class="btn btn-sm btn-danger">
+                                                <i data-feather="trash-2" style="width: 14px; height: 14px;"></i>
+                                            </button>
+                                        </form>
+                                    </div>
+                                </div>
+                                {% endfor %}
                             </div>
                             {% else %}
-                            <div class="text-center text-muted py-3">
-                                <i class="fas fa-user-slash fa-2x mb-2"></i>
-                                <p>No employees added yet</p>
+                            <div class="text-center py-4" style="background: var(--gray-50); border-radius: 1rem;">
+                                <i data-feather="user-x" style="width: 40px; height: 40px; color: var(--gray-400);"></i>
+                                <p style="color: var(--gray-600); margin-top: 1rem;">No employees added yet</p>
                             </div>
                             {% endif %}
                         </div>
@@ -209,103 +253,37 @@
             </div>
         </div>
 
-        <!-- System Information -->
-        <div class="row">
+        <!-- Quick Actions -->
+        <div class="row mt-4 fade-in-up" style="animation-delay: 0.7s;">
             <div class="col-12">
                 <div class="card">
                     <div class="card-header">
-                        <h5 class="mb-0">
-                            <i class="fas fa-info-circle me-2"></i>System Information
+                        <h5 style="margin: 0;">
+                            <i data-feather="zap" style="width: 20px; height: 20px;"></i>
+                            Quick Actions
                         </h5>
                     </div>
                     <div class="card-body">
-                        <div class="row">
+                        <div class="row g-3">
                             <div class="col-md-3">
-                                <div class="card bg-light">
-                                    <div class="card-body text-center">
-                                        <i class="fas fa-users fa-2x text-primary mb-2"></i>
-                                        <h4 class="mb-0">{{ employees|length }}</h4>
-                                        <small class="text-muted">Total Employees</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-3">
-                                <div class="card bg-light">
-                                    <div class="card-body text-center">
-                                        <i class="fas fa-shield-alt fa-2x text-success mb-2"></i>
-                                        <h4 class="mb-0">Perpetual</h4>
-                                        <small class="text-muted">Software License</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-3">
-                                <div class="card bg-light">
-                                    <div class="card-body text-center">
-                                        <i class="fas fa-clock fa-2x text-warning mb-2"></i>
-                                        <h4 class="mb-0">{{ config.break_time_minutes }}</h4>
-                                        <small class="text-muted">Break Time (min)</small>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-3">
-                                <div class="card bg-light">
-                                    <div class="card-body text-center">
-                                        <i class="fas fa-camera fa-2x text-info mb-2"></i>
-                                        <h4 class="mb-0">{{ config.screenshot_interval_minutes }}</h4>
-                                        <small class="text-muted">Screenshot Interval</small>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="mt-4">
-                            <h6>🚀 Quick Actions:</h6>
-                            <div class="btn-group" role="group">
-                                <button type="button" class="btn btn-outline-primary" onclick="triggerCleanup()">
-                                    <i class="fas fa-broom me-1"></i>Generate Reports & Cleanup
-                                </button>
-                                <button type="button" class="btn btn-outline-success" onclick="sendReports()">
-                                    <i class="fas fa-envelope me-1"></i>Send Email Reports
-                                </button>
-                                <a href="/daily_reports" class="btn btn-outline-info">
-                                    <i class="fas fa-chart-bar me-1"></i>View Daily Reports
-                                </a>
-                                <a href="/mobile_info" class="btn btn-outline-warning">
-                                    <i class="fas fa-mobile-alt me-1"></i>Mobile Access
+                                <a href="/daily_reports" class="btn btn-primary w-100">
+                                    <i data-feather="file-text" style="width: 16px; height: 16px;"></i> View Reports
                                 </a>
                             </div>
-                        </div>
-
-                        <div class="mt-4">
-                            <h6>📋 Setup Instructions:</h6>
-                            <ol class="small">
-                                <li>Add employees using the form above</li>
-                                <li>Configure email settings for automated reports</li>
-                                <li>Install tracker on employee PCs using Windows deployment package</li>
-                                <li>Monitor productivity from Dashboard and Daily Reports</li>
-                                <li>Employees can access reports via email or mobile API</li>
-                            </ol>
-                        </div>
-
-                        <div class="mt-3">
-                            <h6>🔧 System Features:</h6>
-                            <div class="row">
-                                <div class="col-md-6">
-                                    <ul class="small">
-                                        <li>✅ Real-time activity tracking</li>
-                                        <li>✅ Screenshot monitoring</li>
-                                        <li>✅ Productivity scoring</li>
-                                        <li>✅ Break time management</li>
-                                    </ul>
-                                </div>
-                                <div class="col-md-6">
-                                    <ul class="small">
-                                        <li>✅ Multi-employee comparison</li>
-                                        <li>✅ CSV report exports</li>
-                                        <li>✅ Email notifications</li>
-                                        <li>✅ Auto screenshot cleanup</li>
-                                    </ul>
-                                </div>
+                            <div class="col-md-3">
+                                <a href="/mobile_info" class="btn btn-warning w-100">
+                                    <i data-feather="smartphone" style="width: 16px; height: 16px;"></i> Mobile Access
+                                </a>
+                            </div>
+                            <div class="col-md-3">
+                                <a href="/dashboard" class="btn btn-info w-100">
+                                    <i data-feather="home" style="width: 16px; height: 16px;"></i> Dashboard
+                                </a>
+                            </div>
+                            <div class="col-md-3">
+                                <a href="/compare" class="btn btn-success w-100">
+                                    <i data-feather="bar-chart" style="width: 16px; height: 16px;"></i> Rankings
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -314,68 +292,9 @@
         </div>
     </div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script>
-        // Add confirmation dialogs for destructive actions
-        document.querySelectorAll('form[action*="remove_employee"]').forEach(form => {
-            form.addEventListener('submit', function(e) {
-                if (!confirm('Are you sure you want to permanently remove this employee? All their data will be deleted.')) {
-                    e.preventDefault();
-                }
-            });
-        });
-
-        document.querySelectorAll('form[action*="reset_employee"]').forEach(form => {
-            form.addEventListener('submit', function(e) {
-                if (!confirm('Are you sure you want to reset this employee\'s data? All tracking history will be lost.')) {
-                    e.preventDefault();
-                }
-            });
-        });
-
-        function triggerCleanup() {
-            if (confirm('Generate daily reports and cleanup old data/screenshots?')) {
-                fetch('/admin/cleanup_data', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    }
-                })
-                .then(response => response.json())
-                .then(data => {
-                    if (data.success) {
-                        alert('✅ Reports generated and cleanup completed successfully!');
-                    } else {
-                        alert('❌ Cleanup failed: ' + data.message);
-                    }
-                })
-                .catch(error => {
-                    alert('❌ Error: ' + error);
-                });
-            }
-        }
-
-        function sendReports() {
-            if (confirm('Send daily email reports to all employees and founder?')) {
-                fetch('/admin/send_reports', {
-                    method: 'POST',
-                    headers: {
-                        'Content-Type': 'application/json',
-                    }
-                })
-                .then(response => response.json())
-                .then(data => {
-                    if (data.success) {
-                        alert('✅ Daily reports sent successfully!');
-                    } else {
-                        alert('❌ Email sending failed: ' + data.message);
-                    }
-                })
-                .catch(error => {
-                    alert('❌ Error: ' + error);
-                });
-            }
-        }
+        feather.replace();
     </script>
 </body>
 </html>
